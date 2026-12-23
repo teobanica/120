@@ -1,0 +1,1228 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{question}[thm]{Question}
+\newtheorem{conjecture}[thm]{Conjecture}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\title{Sound speeds in a spinor gas of chromium atoms}
+\author{Opus 5.6 and Teo 2.2}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+A chromium atom has spin 3. Without a magnetic field its 7 internal states are free, and a condensate can choose the symmetry of a polyhedron. We study the sound waves of such a gas. For the measured scattering lengths the favored state is a regular hexagon. We compute its whole spectrum in closed form, with 4 sounds and 3 modes with a gap, and we prove that the hexagon has the lowest energy exactly when all these frequencies are real. When $a_4\leq a_6$ and $a_2$ is not too large, this means $11a_0\leq21a_4-10a_6$. The proof uses 2 identities with sums of squares, and one of them gives a sharp inequality for all integer spins $s\geq3$. We find a theorem of Pythagoras. The squares of 2 of the speeds, one for the density and one for the spin, add up to the square of the sound speed in a strong field. This remains true for a magnetic gas, for waves along the axis of the hexagon or orthogonal to it. The magnetic forces leave the sound of density unchanged, and split the 3 others according to the direction of the wave. We ask whether one can hear the polyhedron, and we follow the speeds through the neighboring phase, where one of them vanishes at a point which we determine. In a trap the condensate is a hexagon constant in space, also with magnetic forces, as long as the uniform gas is stable. The lowest spin waves in a harmonic trap have the frequencies of the trap, multiplied by a ratio of sound speeds, in the limit of a large cloud. We compare these results with the parameters of the experiments in Villetaneuse.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+In a strong magnetic field a cold gas of chromium has a single sound, because all the atoms point in the same direction. What happens when the field is switched off? The atom $^{52}$Cr has spin 3, with 7 internal states, and its magnetic moment is 6 Bohr magnetons. In zero field a condensate is described by a vector of $\mathbb C^7$ at each point, and the interactions choose this vector. By a construction of Majorana, a state of spin 3 is the same thing as 6 points on a sphere, up to a phase. Barnett, Turner and Demler~\cite{BTD} used this picture for the phases of such condensates, and polyhedra with 6 vertices appeared, such as the hexagon and the octahedron.
+
+A polyhedron can be rotated. Each broken symmetry gives slow waves, so a gas of this type can have several sounds, one for the density and the others for the spin. The purpose of this paper is to compute their speeds, and to see what they tell us about the polyhedron.
+
+This is a new chapter in our project on sound across the periodic table. For sodium~\cite{CLs} there were 2 components and 2 sounds. For erbium~\cite{LO} there was one component, and the difficulty was in the long range of the magnetic force. Chromium has both aspects, since it has 7 components and magnetic forces. It is also one of the few elements where the zero field regime was studied experimentally. Pasquiou and collaborators~\cite{Pa} lowered the field below 1 mG and saw the magnetization of the condensate disappear.
+
+Two chromium atoms at short distance have a total spin $0,2,4$ or $6$, with scattering lengths $a_0,a_2,a_4,a_6$. For a uniform gas of density $n$ we use units with $\hbar=m=1$ and we write $g_F=4\pi na_F$. In a strong field the speed of sound $c_F$ is given by $c_F^2=g_6$, if we ignore the magnetic forces. In zero field a candidate for the ground state is
+\[
+ z=\frac{|3\rangle+|-3\rangle}{\sqrt2} ,
+\]
+whose 6 points form a regular hexagon on the equator. Here is our first result.
+
+\begin{introthm}
+When the squares of all its frequencies are positive, the hexagon with contact forces has exactly $4$ sounds. If $c$ is the speed for the density, $c_z$ the speed for rotations about the axis of the hexagon and $c_\perp$ the common speed for rotations about the $2$ other axes, then
+\[
+ c^2+c_z^2=c_F^2 ,\qquad c_\perp^2=\frac{21a_4+a_6-22a_0}{154}\cdot 4\pi n ,
+\]
+where $c_F$ is the sound speed in a strong field, at the same density.
+\end{introthm}
+
+So the scattering lengths $a_0,a_2,a_4$, which are not precisely known, disappear from the first formula. The sounds of the demagnetized gas are related by a right triangle to the only sound of the magnetized one. We will prove a version with the magnetic forces included.
+
+Is the hexagon the ground state of chromium? Diener and Ho~\cite{DH} and Santos and Pfau~\cite{SP} found the phases of the spin 3 gas in 2006 by minimization, when $a_0$ was unknown. Kawaguchi and Ueda~\cite{KUs} obtained them later from symmetry, by comparing the energies of a list of candidates. We give a proof that covers all the states of $\mathbb C^7$. A state with real frequencies is a local minimum of the energy, and in general this says nothing about the other states. The hexagon is better than that.
+
+\begin{introthm}
+Among the uniform states of the gas with contact forces, the hexagon has the lowest energy exactly when the squares of the frequencies of all its spin waves are positive or zero. If $a_4\leq a_6$ and $11a_2<18a_4-7a_6$, this means
+\[
+ 11a_0\leq21a_4-10a_6 ,
+\]
+and when the inequality is strict the hexagon is the unique ground state, up to phases and rotations.
+\end{introthm}
+
+The key is in 2 identities between polynomials. The first one writes the weight of a pair of atoms in the channel of spin 2 as a combination of 2 squares. It leads to a sharp bound for this weight, and we prove such a bound for all integer spins $s\geq3$, where the hexagon is replaced by the regular polygon with $2s$ vertices. The second identity has 5 squares, and it controls the magnetization. For chromium, with the values of~\cite{dP,Pb}, the theorem gives the limit $a_0=29$ in Bohr radii, and the measured value is $13.5$. So the hexagon is favored. The error bars do not exclude its neighbor, and we compute the sounds on the other side too.
+
+The magnetic forces have a remarkable effect. The hexagon has no magnetization, so its energy does not change. The waves of spin do carry a magnetization, and their speeds depend on the angle between the wave vector and the axis of the hexagon.
+
+\begin{introthm}
+The magnetic forces do not change the speed $c$ of the density sound in the hexagon. For waves along the axis of the hexagon, and for waves orthogonal to it, the relation $c^2+c_z^2=c_F^2$ remains true, where $c_F$ is the speed for the same direction of the wave, in a gas magnetized along the axis.
+\end{introthm}
+
+For chromium the effect is large. The speed $c_z$ goes from $0.57$ for waves orthogonal to the axis to $0.88$ for waves along it, in units where an ordinary gas with scattering length of 100 Bohr radii has speed 1.
+
+Finally we look at the gas in a trap, since this is where the experiments are done. In a large cloud, sound speeds are measured through the frequencies of collective modes. For a scalar condensate these were found by Stringari~\cite{S}.
+
+\begin{introthm}
+Assume that the hexagon is the unique ground state of the uniform gas with contact forces. In every trap the condensate is again a hexagon, constant in space, multiplied by a scalar function. In a harmonic trap with frequencies $\omega_1,\omega_2,\omega_3$, if $c_z,c_\perp<c$, the lowest frequencies of the spin waves which are odd in the coordinate $x_i$ are at least
+\[
+ \frac{c_z}{c}\,\omega_i ,\qquad \frac{c_\perp}{c}\,\omega_i ,\qquad \frac{c_\perp}{c}\,\omega_i
+\]
+for every number of atoms, and they converge to these $3$ values when the number of atoms tends to infinity.
+\end{introthm}
+
+These ratios are about $0.93$ and $0.37$ for chromium. The first statement remains true with magnetic forces, provided that the sounds of the uniform gas are stable in all the directions, and this is the case for chromium. We also give the simplest spin waves with magnetic forces, in the hydrodynamic approximation, for the trap of the experiment.
+
+The spin waves of chromium in zero field have not been observed, as far as we know. The numbers that we give are predictions of a mean field theory at zero temperature. We discuss at the end what they mean for the experiments in Villetaneuse.
+
+The paper is organized as follows. In Section 1 we describe the gas and its energy. In Section 2 we explain how to compute sound speeds from broken symmetries. In Sections 3 and 4 we solve the hexagon and we prove the theorem of Pythagoras. In Section 5 we prove that the hexagon is the ground state. In Section 6 we compare the polyhedra and we cross the transition. In Section 7 we add the magnetic forces, and in Section 8 the trap. Section 9 is about the experiments, and Section 10 contains the description of the programs and some questions.
+
+\medskip
+
+{\em Acknowledgements.} We would like to thank GPT for a very useful report on this paper, and in particular for the proof of the inequality for all integer spins, for the identity which controls the magnetization, and for the speed of the transverse waves in the neighboring phase.
+
+\section{Chromium in zero magnetic field}
+
+The element was discovered by Vauquelin in 1797, and it takes its name from the Greek word for color. Its atoms have 6 electrons with parallel spins and no orbital momentum, which gives the spin 3. The first condensate was made at Stuttgart in 2005 by Griesmaier and collaborators~\cite{Gr}, with the isotope $^{52}$Cr. In a strong field the sound of this gas depends on its direction with respect to the field, and the group of Laburthe-Tolra measured this in 2012~\cite{Bi}.
+
+In a very weak field the energy of a spin in the field no longer dominates the interactions between the atoms. For the alkali atoms this regime was studied after the theory of Ho~\cite{H} and of Ohmi and Machida~\cite{OM}. For chromium the critical field is a fraction of a milligauss. In the experiment~\cite{Pa} the condensate was prepared with all the atoms in the lowest state, the field was lowered, and the atoms spread over the 7 states. Magnetic forces are needed for this, because the contact forces conserve the total spin.
+
+We denote by $|3\rangle,|2\rangle,\ldots,|-3\rangle$ the standard basis of $\mathbb C^7$, by $S_x,S_y,S_z$ the spin matrices, and by $\langle\,,\rangle$ the scalar product, linear at left. We write $z=(z_3,\ldots,z_{-3})$ for a vector with $|z|=1$. The tensor square $\mathbb C^7\otimes\mathbb C^7$ is the sum of the spaces of total spin $F=0,1,\ldots,6$. Let $P_F$ be the projections on these spaces, and let
+\[
+ w_F(z)=|P_F(z\otimes z)|^2 ,\qquad F=0,2,4,6 ,
+\]
+be the weights of a pair of atoms in the state $z$. For $F$ odd the weights are $0$, by symmetry. The sum of the 4 weights is $1$. The interaction energy per atom is $V(z)/2$, where
+\[
+ V(z)=g_0w_0+g_2w_2+g_4w_4+g_6w_6 .
+\]
+
+The condensate is a function $\psi=\sqrt n\,\varphi$ of space and time with values in $\mathbb C^7$. It satisfies the Gross-Pitaevskii equation
+\[
+ i\,\partial_t\varphi=-\frac12\Delta\varphi+G(\varphi) ,\qquad
+ \langle G(\varphi),y\rangle=\sum_Fg_F\,\langle P_F(\varphi\otimes\varphi),y\otimes\varphi\rangle .
+\]
+The uniform solutions of minimal energy are $\varphi=e^{-i\mu t}z$, where $z$ minimizes $V$ on the unit sphere, with $G(z)=\mu z$ and $\mu=V(z)$.
+
+It is useful to replace the 4 weights by quantities with a clear meaning. The first one is $7w_0(z)=|\langle z,z^t\rangle|^2$, where $z^t$ is the time reversal of $z$, with components
+\[
+ (z^t)_m=(-1)^{3-m}\,\overline{z_{-m}} .
+\]
+This number is between $0$ and $1$, and it is $1$ when $z$ is equal to its time reversal up to a phase. We will call such states real. The second one is the magnetization, which is the vector $\langle S\rangle$ with components $\langle S_az,z\rangle$. The operator $\sum_aS_a\otimes S_a$ takes the values $-12,-9,-2,9$ for $F=0,2,4,6$. Therefore
+\[
+ |\langle S\rangle|^2=-12w_0-9w_2-2w_4+9w_6 .
+\]
+With this relation and with $w_0+w_2+w_4+w_6=1$ we can eliminate $w_4$ and $w_6$.
+
+\begin{prop}\label{abc}
+We have $V=\kappa+7\alpha\,w_0+7\beta\,w_2+\gamma\,|\langle S\rangle|^2$, where
+\[
+ \gamma=\frac{g_6-g_4}{11},\qquad \beta=\frac{g_2-g_6}7+\frac{18}7\,\gamma,\qquad \alpha=\frac{g_0-g_6}7+3\gamma,\qquad \kappa=g_6-9\gamma .
+\]
+In particular $V=g_6$ for the magnetized state $|3\rangle$.
+\end{prop}
+
+\begin{proof}
+The 2 linear relations give $11w_4=9-21w_0-18w_2-|\langle S\rangle|^2$. We insert this into $V=g_6+(g_0-g_6)w_0+(g_2-g_6)w_2+(g_4-g_6)w_4$. For the state $|3\rangle$ we have $w_6=1$.
+\end{proof}
+
+This is the form of the energy in~\cite{DH}, up to notation. The signs of the 3 numbers have a simple interpretation. For $\alpha<0$ the gas prefers real states. For $\beta<0$ it prefers states with a large quadrupole moment, and for $\gamma>0$ it avoids magnetization.
+
+What are the numbers for $^{52}$Cr? Werner and collaborators~\cite{W} found $a_6=112(14)$, $a_4=58(6)$ and $a_2=-7(20)$ in Bohr radii, from the positions of Feshbach resonances. The accepted value of $a_6$ is now $102.5(4)$, see~\cite{Ch}. The value $a_4=64(4)$ was found in~\cite{Pb} from the relaxation of the spin, and the first determination of the last scattering length,
+\[
+ a_0=13.5^{\,+11}_{\,-10.5} ,
+\]
+comes from the experiment~\cite{dP} with 2 clouds of opposite spins. The errors in the last formula are at 95 percent confidence. In our computations we use the central values
+\[
+ a_0=13.5,\qquad a_2=-7,\qquad a_4=64,\qquad a_6=102.5 .
+\]
+
+We will measure speeds in units of $c_*=\sqrt{4\pi n\cdot100\,a_B}$, where $a_B$ is the Bohr radius. This is the sound speed of a scalar gas with scattering length $100\,a_B$, and it is $3.15$ mm/s for chromium at the density $10^{14}$ cm$^{-3}$. In these units we have $g_F=a_F/100$, and chromium has the following constants.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|}
+\hline
+$\kappa$&$\alpha$&$\beta$&$\gamma$\\
+\hline
+$0.7100$&$-0.0221$&$-0.0664$&$0.0350$\\
+\hline
+\end{tabular}
+\end{center}
+
+The numbers $\alpha,\beta,\gamma$ are small compared with $\kappa$. This is a first indication that a chromium gas has slow waves of spin.
+
+\begin{prop}\label{magnet}
+In a field along the $z$ axis, let $p$ be the Zeeman energy per unit of spin. If $\alpha\geq\frac5{12}\beta$, $\beta\leq0$ and $\gamma\geq0$, then the state $|3\rangle$ is stable against uniform perturbations exactly for $p\geq3\gamma-\frac56\beta$.
+\end{prop}
+
+\begin{proof}
+In the field the energy per atom is $\frac12V-p\langle S_zz,z\rangle$. Let $z=|3\rangle+\delta$. A pair of atoms in the state $|3\rangle$ has $z$ component of the spin equal to $6$, so at second order the components $\delta_m$ with $m<3$ do not mix, and $\delta_m$ costs the energy
+\[
+ \big((3-m)p-(g_6-h_m)\big)|\delta_m|^2 .
+\]
+Here $h_m$ is the interaction energy of an atom in the state $|m\rangle$ with the condensate, including exchange. The Clebsch-Gordan coefficients give $g_6-h_m=(3-m)p_m$, with
+\[
+ p_2=0,\quad p_1=p_0=3\gamma,\quad p_{-1}=3\gamma-\frac5{12}\beta,\quad p_{-2}=3\gamma-\frac56\beta,\quad p_{-3}=3\gamma-\frac{25}{36}\beta-\frac13\alpha .
+\]
+The value $p_2=0$ corresponds to a rotation of the spin. The largest of the other numbers is $p_{-2}$, precisely under the assumption on $\alpha$.
+\end{proof}
+
+For chromium the assumption holds, and the critical field is $p=0.1604$. This is a local statement. We will see in Section 5 that at the same field the state $|3\rangle$ becomes the ground state among all states. The number $5/12$ will also return.
+
+\section{Sound from broken symmetries}
+
+The number of slow waves in a system with broken symmetries is the subject of a large literature. Watanabe and Murayama~\cite{WM} and Hidaka~\cite{Hi} proved the general counting rule. For spinor condensates Takahashi and Nitta~\cite{TN} obtained it from the equations of Bogoliubov, with the coefficients of the dispersion relations, and they studied 2 magnetized phases of spin 3. Here we need a formula for the speeds in a gas without magnetization. We state it in a form which is convenient for computations.
+
+Let $z$ be a unit vector with $G(z)=\mu z$. We regard $\mathbb C^7$ as a real space of dimension 14, with scalar product ${\rm Re}\langle x,y\rangle$, and we write $\varphi=e^{-i\mu t}(z+\delta)$. To the first order we obtain
+\[
+ i\,\partial_t\delta=-\frac12\Delta\delta+H\delta ,
+\]
+where $H$ is a real linear, symmetric operator on $\mathbb C^7$. It is the second order part of the energy,
+\[
+ \frac12V(z+\delta)-\mu|z+\delta|^2=-\frac\mu2+{\rm Re}\langle H\delta,\delta\rangle+O(|\delta|^3) ,
+\]
+where $V$ is extended to $\mathbb C^7$ as a homogeneous function of degree 4.
+
+The energy is invariant under phases and rotations, and so $H$ vanishes on the vectors $iz$ and $iS_az$. A state $z$ will be called nondegenerate if $H\geq0$ and if these 4 vectors span the kernel of $H$. We denote by $W$ the real space spanned by $z,S_xz,S_yz,S_zz$. The kernel of $H$ is then $iW$.
+
+\begin{thm}\label{speeds}
+Let $z$ be a nondegenerate state with $\langle S\rangle=0$, and let $p$ be the dimension of $W$. Then $H$ is invertible on a space containing $W$, and the gas has exactly $p$ branches with $\omega(k)\to0$ as $k\to0$. They are sounds, $\omega(k)=c_jk+o(k)$, and the numbers
+\[
+ \frac1{2c_1^2},\ldots,\frac1{2c_p^2}
+\]
+are the eigenvalues of the quadratic form ${\rm Re}\langle H^{-1}x,x\rangle$ on $W$.
+\end{thm}
+
+\begin{proof}
+We have ${\rm Re}\langle iS_az,S_bz\rangle=\frac12\langle i(S_bS_a-S_aS_b)z,z\rangle$, which is a component of $\langle S\rangle$ up to a sign, so it is $0$. Also ${\rm Re}\langle iS_az,z\rangle=0$, since $\langle S_az,z\rangle$ is real. Hence $W$ is orthogonal to $K=iW$, the kernel of $H$, and $H$ is invertible on $K^\perp$.
+
+Consider a wave $\delta=v(t)\cos(k\cdot x)$, and put $\varepsilon=k^2/2$, $L=H+\varepsilon$. Let $J$ be the multiplication by $i$. The equation is $\dot v=-JLv$, and for $w=Lv$ we obtain $\ddot w=LJLJw$. A frequency $\omega$ corresponds to
+\[
+ \omega^2L^{-1}w=(J^tLJ)w .
+\]
+Both $L^{-1}$ and $J^tLJ$ are positive, so the numbers $\varepsilon/\omega^2$ are the eigenvalues of the form $A(w)=\varepsilon\langle L^{-1}w,w\rangle$ with respect to the form $B(w)=\langle LJw,Jw\rangle$, where the scalar products are real. Let $Q$ be the projection on $K$. The operator $J^tHJ$ vanishes on $W$, and it is strictly positive on $W^\perp$. We write $w=\varepsilon^{-1/2}x+y$ with $x\in W$ and $y\in W^\perp$. Since $Qx=0$, we have
+\[
+ A(w)=\langle H^{-1}x,x\rangle+|Qy|^2+O(\sqrt\varepsilon) ,\qquad B(w)=|x|^2+\langle HJy,Jy\rangle+O(\varepsilon)
+\]
+for $x,y$ bounded. So the eigenvalues converge to those of the limiting forms, where $x$ and $y$ are separated. The first part gives the eigenvalues of $\langle H^{-1}x,x\rangle$ on $W$. In the second part, the nonzero eigenvalues are those of the inverse of $J^tHJ$ compressed to $K=JW$, and they are the same numbers. This is the expected multiplicity 2, because a frequency of a real system has a space of solutions of dimension 2. All the other eigenvalues $\varepsilon/\omega^2$ tend to $0$. As $\varepsilon/\omega^2\to1/(2c^2)$ for a sound, we obtain the result, and the other branches have $\omega^2/\varepsilon\to\infty$. For them $\omega$ tends to a positive number, since the equation at $\varepsilon=0$ has no other solution with zero frequency.
+\end{proof}
+
+For the last statement of the proof we need the multiplicity of the zero frequency, which is the dimension of the kernel of a large power of $JH$. The image of $JH$ is $W^\perp$, and the kernel of $(JH)^2$ is $K+H^{-1}W$. A vector $y+H^{-1}w$ with $y\in K$ and $w\in W$ is in the image only if ${\rm Re}\langle H^{-1}w,w\rangle=0$, so only for $w=0$. Hence $(JH)^3$ has the same kernel as $(JH)^2$, of dimension $2p$, and this is exactly the number of dimensions taken by the $p$ sounds. By continuity the other frequencies stay away from $0$. The assumption $\langle S\rangle=0$ is essential. In a magnetized state 2 of the rotations are conjugate variables, and they give a single wave with $\omega$ proportional to $k^2$, see~\cite{WM}.
+
+What is the sound of the density? The answer is the same for all the states of this type.
+
+\begin{cor}\label{density}
+Under the assumptions of Theorem~$\ref{speeds}$, one of the speeds is $c=\sqrt{V(z)}$, and it corresponds to waves of the density. The $p-1$ other speeds correspond to the spin.
+\end{cor}
+
+\begin{proof}
+The function $G$ is homogeneous of degree 3 and $G(z)=\mu z$. Therefore $Hz=3\mu z-\mu z=2\mu z$, where we used that $H$ is the derivative of $G$ at $z$, minus $\mu$. So $H^{-1}z=z/(2\mu)$. As $z$ is orthogonal to the vectors $S_az$, the form of Theorem~\ref{speeds} splits, and $2c^2=2\mu$.
+\end{proof}
+
+When a vector $S_az$ is an eigenvector of $H$, with eigenvalue $\lambda$, the corresponding speed is given by $c_a^2=\lambda/2$. This happens when the symmetry group of $z$ is large enough. If $z$ has a symmetry, that is, a rotation $R$ with $Rz=e^{i\theta}z$, then $e^{-i\theta}R$ commutes with $H$, and it permutes the vectors $S_az$ as it permutes the axes. For a real state the time reversal gives one more symmetry.
+
+There is also a simple physical picture. A rotation of the state by an angle $\theta_a$ about the axis $a$, slowly variable in space, costs the energy $\frac12N_{aa}|\nabla\theta_a|^2$, where
+\[
+ N_{ab}={\rm Re}\langle S_az,S_bz\rangle .
+\]
+The variable conjugate to $\theta_a$ is the magnetization. Its cost is the inverse of the susceptibility. The square of the speed is the stiffness divided by the susceptibility, as for a wave on a string or for the second sound of helium. The matrix $N$ has trace $12$, and it was called the nematic tensor in~\cite{DH}.
+
+\begin{thm}\label{inert}
+Let $z$ be a nondegenerate state with $\langle S\rangle=0$ whose symmetry group is that of a regular polygon with at least $3$ vertices, acting with its axis along $z$. Then the gas has $4$ sounds, and $2$ of the speeds are equal. If the symmetry group is that of the cube, then there are $4$ sounds, and $3$ of the speeds are equal.
+\end{thm}
+
+\begin{proof}
+In both cases the group is finite, so the vectors $S_xz,S_yz,S_zz$ are linearly independent, and with $z$ they span a space of dimension 4. The scalar product and the form ${\rm Re}\langle H^{-1}x,x\rangle$ on the span of the 3 vectors are invariant under the group. For the polygon the rotations by the angle $2\pi/r$, with $r\geq3$, and the rotations by $\pi$ separate the axis $z$ from the plane of $x,y$, where they act irreducibly. So there is a double eigenvalue. For the group of the cube the action on the 3 axes is irreducible.
+\end{proof}
+
+\section{The 4 sounds of the hexagon}
+
+We consider now the state $z=(|3\rangle+|-3\rangle)/\sqrt2$. In the picture of Majorana, a vector $z$ corresponds to the 6 zeros on the sphere of the polynomial $\sum_m\binom6{3+m}^{1/2}z_{-m}\,\zeta^{3+m}$, up to conventions, where a missing degree means zeros at infinity. For our state this is $1+\zeta^6$, so we have a regular hexagon on the equator. The following picture shows it with 3 other states, which we will meet later.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.25,font=\small]
+\foreach \x/\t in {0/{hexagon},2.9/{octahedron},5.8/{neighbor},8.7/{line}}{
+ \begin{scope}[shift={(\x,0)}]
+ \draw[black!45] (0,0) circle (1);
+ \draw[black!45] (-1,0) arc (180:360:1 and .3);
+ \draw[black!30,dashed] (1,0) arc (0:180:1 and .3);
+ \node at (0,-1.4) {\t};
+ \end{scope}}
+\begin{scope}
+\draw[magenta,thick] (1,0)--(.5,.26)--(-.5,.26)--(-1,0)--(-.5,-.26)--(.5,-.26)--cycle;
+\foreach \p in {(1,0),(.5,.26),(-.5,.26),(-1,0),(-.5,-.26),(.5,-.26)} \fill[magenta] \p circle (.06);
+\end{scope}
+\begin{scope}[shift={(2.9,0)}]
+\draw[magenta,thick] (0,.95)--(.85,-.16)--(-.53,-.25)--cycle (0,.95)--(-.85,.16)--(-.53,-.25) (0,-.95)--(.85,-.16) (0,-.95)--(-.53,-.25) (0,-.95)--(-.85,.16);
+\draw[magenta,dashed] (.53,.25)--(.85,-.16) (.53,.25)--(-.85,.16) (.53,.25)--(0,.95) (.53,.25)--(0,-.95);
+\foreach \p in {(0,.95),(0,-.95),(.85,-.16),(-.85,.16),(-.53,-.25),(.53,.25)} \fill[magenta] \p circle (.06);
+\end{scope}
+\begin{scope}[shift={(5.8,0)}]
+\draw[magenta,thick] (0,.95)--(.53,.42)--(0,-.95) (0,.95)--(-.53,.66)--(0,-.95) (0,.95)--(-.53,-.66)--(0,-.95) (0,.95)--(.53,-.42)--(0,-.95) (.53,.42)--(.53,-.42)--(-.53,.66)--(-.53,-.66)--cycle;
+\foreach \p in {(0,.95),(0,-.95),(.53,.42),(-.53,.66),(-.53,-.66),(.53,-.42)} \fill[magenta] \p circle (.06);
+\end{scope}
+\begin{scope}[shift={(8.7,0)}]
+\draw[magenta,thick] (0,.95)--(0,-.95);
+\fill[magenta] (0,.95) circle (.1); \fill[magenta] (0,-.95) circle (.1);
+\node[right] at (.06,.72) {$3$}; \node[right] at (.06,-.72) {$3$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+The collective modes of the hexagon were classified by symmetry by Barnett, Podolsky and Refael~\cite{BPR}, who found 3 slow modes of spin and 3 modes with a gap. Their method does not use the microscopic energy, so it gives no frequencies for this state. With the energy we can find everything.
+
+\begin{thm}\label{hexagon}
+The $7$ branches of the hexagon with contact forces are as follows, with $e=k^2/2$, where the third and the fifth ones are double:
+
+\medskip
+\centerline{\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{|c|c|c|}
+\hline
+branch&$\omega^2$&speed$^2$, or $\omega^2$ at $k=0$\\
+\hline
+density&$e\,(e+2c^2)$&$c^2=\kappa+\alpha+\frac{25}{12}\beta$\\
+\hline
+axial spin&$e\,(e+2c_z^2)$&$c_z^2=9\gamma-\alpha-\frac{25}{12}\beta$\\
+\hline
+transverse spin&$e\,(e+2c_\perp^2)$&$c_\perp^2=\frac32\gamma-\alpha$\\
+\hline
+simple gap&$(e-2\alpha-\frac5{12}\beta)(e-\frac{15}4\beta)$&$\frac{15}2\beta(\alpha+\frac5{24}\beta)$\\
+\hline
+double gap&$(e-2\alpha)(e-\frac52\beta)$&$5\alpha\beta$\\
+\hline
+\end{tabular}}
+
+\medskip\noindent
+The hexagon is nondegenerate exactly when $\alpha<0$, $\beta<0$, $2\alpha<3\gamma$ and $c,c_z$ are real and nonzero.
+\end{thm}
+
+\begin{proof}
+The contact forces conserve $S_z$. In the equation for $\delta$, a component $\delta_m$ is coupled to $\delta_{m'}$ when $m'-m\in\{0,\pm6\}$, and to $\overline{\delta_{m'}}$ when $m+m'\in\{0,\pm6\}$. So the pairs $(\delta_m,\delta_{-m})$ do not mix with each other. For $|m|<3$ the operator $H$ has the form
+\[
+ (H\delta)_m=A_m\delta_m+B_m\overline{\delta_{-m}} ,
+\]
+with $A_m=A_{-m}$ and $B_m=B_{-m}$ real, and its eigenvalues are $A_m\pm B_m$, each of them double for $m\neq0$. The Clebsch-Gordan coefficients give
+\[
+ A_2\pm B_2\in\{0,3\gamma-2\alpha\},\quad A_1\pm B_1\in\left\{-\frac52\beta,-2\alpha\right\},\quad A_0\pm B_0\in\left\{-2\alpha-\frac5{12}\beta,-\frac{15}4\beta\right\} .
+\]
+In each case, the 2 eigenspaces are exchanged by the multiplication by $i$. This gives $\omega^2=(e+A_m+B_m)(e+A_m-B_m)$. For $m=\pm3$ the vectors $iz$ and $iS_zz$ are in the kernel of $H$, and the vectors $z$ and $S_zz$ are eigenvectors, with eigenvalues $2V(z)$ and $18\gamma-2\alpha-\frac{25}6\beta$. For the first one we use Corollary~\ref{density} and the weights
+\[
+ w_0=\frac17,\qquad w_2=\frac{25}{84},\qquad w_4=\frac9{154},\qquad w_6=\frac{463}{924} .
+\]
+Finally $S_xz$ and $S_yz$ belong to the components $m=\pm2$, with eigenvalue $3\gamma-2\alpha$. The last statement is clear from the list of eigenvalues.
+\end{proof}
+
+In terms of the scattering lengths the 3 speeds are
+\[
+ \frac{c^2}{4\pi n}=\frac{a_0}7+\frac{25a_2}{84}+\frac{9a_4}{154}+\frac{463a_6}{924} ,\qquad
+ \frac{c_z^2}{4\pi n}=-\frac{a_0}7-\frac{25a_2}{84}-\frac{9a_4}{154}+\frac{461a_6}{924} ,
+\]
+and the formula for $c_\perp$ in the introduction, which does not contain $a_2$. For chromium we find $c=0.741$, $c_z=0.690$ and $c_\perp=0.273$, in units of $c_*$. The effective scattering length for the density is $54.9$ Bohr radii, nearly half of $a_6$. The simple gap is at the frequency $0.134$ and the double gap at $0.086$, in units of $c_*^2$. Here is the spectrum.
+
+\begin{center}
+\begin{tikzpicture}[x=7.6cm,y=4.6cm,>=stealth,font=\small]
+\draw[->] (0,0)--(1.32,0) node[right] {$k/c_*$};
+\draw[->] (0,0)--(0,1.27) node[above] {$\omega/c_*^2$};
+\foreach \x in {.4,.8,1.2} \draw (\x,.015)--(\x,-.015) node[below] {$\x$};
+\foreach \y in {.4,.8,1.2} \draw (.01,\y)--(-.01,\y) node[left] {$\y$};
+\draw[magenta,very thick] plot coordinates {(0.000,0.0000) (0.050,0.0371) (0.100,0.0743) (0.150,0.1118) (0.200,0.1496) (0.250,0.1879) (0.300,0.2269) (0.350,0.2666) (0.400,0.3071) (0.450,0.3486) (0.500,0.3911) (0.550,0.4348) (0.600,0.4798) (0.650,0.5261) (0.700,0.5738) (0.750,0.6230) (0.800,0.6738) (0.850,0.7263) (0.900,0.7804) (0.950,0.8364) (1.000,0.8941) (1.050,0.9538) (1.100,1.0153) (1.150,1.0789) (1.200,1.1444)};
+\draw[blue,very thick] plot coordinates {(0.000,0.0000) (0.050,0.0345) (0.100,0.0691) (0.150,0.1040) (0.200,0.1394) (0.250,0.1752) (0.300,0.2117) (0.350,0.2490) (0.400,0.2872) (0.450,0.3264) (0.500,0.3668) (0.550,0.4083) (0.600,0.4512) (0.650,0.4955) (0.700,0.5413) (0.750,0.5887) (0.800,0.6378) (0.850,0.6885) (0.900,0.7411) (0.950,0.7955) (1.000,0.8518) (1.050,0.9100) (1.100,0.9703) (1.150,1.0325) (1.200,1.0969)};
+\draw[brown,very thick] plot coordinates {(0.000,0.0000) (0.050,0.0137) (0.100,0.0278) (0.150,0.0425) (0.200,0.0582) (0.250,0.0751) (0.300,0.0935) (0.350,0.1136) (0.400,0.1354) (0.450,0.1593) (0.500,0.1852) (0.550,0.2132) (0.600,0.2435) (0.650,0.2760) (0.700,0.3108) (0.750,0.3480) (0.800,0.3875) (0.850,0.4295) (0.900,0.4738) (0.950,0.5206) (1.000,0.5698) (1.050,0.6214) (1.100,0.6755) (1.150,0.7321) (1.200,0.7911)};
+\draw[black!60,dashed] plot coordinates {(0.000,0.1339) (0.050,0.1354) (0.100,0.1398) (0.150,0.1472) (0.200,0.1573) (0.250,0.1701) (0.300,0.1855) (0.350,0.2033) (0.400,0.2236) (0.450,0.2463) (0.500,0.2715) (0.550,0.2989) (0.600,0.3288) (0.650,0.3611) (0.700,0.3957) (0.750,0.4328) (0.800,0.4723) (0.850,0.5142) (0.900,0.5586) (0.950,0.6053) (1.000,0.6546) (1.050,0.7063) (1.100,0.7604) (1.150,0.8170) (1.200,0.8761)};
+\draw[black!60,dotted,thick] plot coordinates {(0.000,0.0858) (0.050,0.0873) (0.100,0.0918) (0.150,0.0992) (0.200,0.1094) (0.250,0.1221) (0.300,0.1373) (0.350,0.1549) (0.400,0.1749) (0.450,0.1972) (0.500,0.2220) (0.550,0.2491) (0.600,0.2786) (0.650,0.3105) (0.700,0.3448) (0.750,0.3816) (0.800,0.4208) (0.850,0.4624) (0.900,0.5065) (0.950,0.5531) (1.000,0.6021) (1.050,0.6536) (1.100,0.7076) (1.150,0.7640) (1.200,0.8229)};
+\node[right,magenta] at (1.2,1.17) {density};
+\node[right,blue] at (1.2,1.06) {axial spin};
+\node[right,black!70] at (1.2,.93) {simple gap};
+\node[right,black!70] at (1.2,.835) {double gap};
+\node[right,brown] at (1.2,.745) {transverse spin, double};
+\end{tikzpicture}
+\end{center}
+
+Do the frequencies determine the forces? The 2 speeds $c$ and $c_\perp$ and one of the gaps, together with the known value of $a_6$, give 3 equations for $a_0,a_2,a_4$. So in principle the spectrum of the hexagon measures the 3 scattering lengths which are poorly known.
+
+\begin{thm}\label{inverse}
+For a nondegenerate hexagon at a given density, the $3$ speeds $c,c_z,c_\perp$ and the double gap determine the $4$ scattering lengths.
+\end{thm}
+
+\begin{proof}
+Let $x=-\alpha>0$ and $y=-\beta>0$. The formulas in Theorem~\ref{hexagon} give
+\[
+ 6c_\perp^2-c_z^2=5x-\frac{25}{12}y ,
+\]
+and the double gap gives the product $xy$. Eliminating $y$ we get a quadratic equation for $x$, whose 2 roots have a negative product. So there is only one positive root. Now $x$ and $y$ are known, and $c_\perp$ gives $\gamma$, and $c$ gives $\kappa$. By Proposition~\ref{abc} we have the scattering lengths.
+\end{proof}
+
+\section{A theorem of Pythagoras}
+
+The formulas for $c^2$ and $c_z^2$ in Theorem~\ref{hexagon} have an obvious sum, $\kappa+9\gamma=g_6$. This is the square of the speed in a strong field. The reason is elementary, and it works for every spin.
+
+Let $s$ be a spin, with states $|s\rangle,\ldots,|-s\rangle$, and let $V$ be the interaction energy for arbitrary contact forces which are invariant under rotations. For $m>0$ we consider the states $|m\rangle$ and $z=(|m\rangle+|-m\rangle)/\sqrt2$.
+
+\begin{thm}\label{pyth}
+Assume that $s<3m$. Then the gas in the state $z=(|m\rangle+|-m\rangle)/\sqrt2$ has a wave of density with speed $c$ and a wave of axial spin with speed $c_z$, if their squares are positive, and
+\[
+ c^2+c_z^2=V(|m\rangle) .
+\]
+In particular, for $m=s$ the right term is $c_F^2$, the square of the sound speed for the magnetized state $|s\rangle$.
+\end{thm}
+
+\begin{proof}
+For $\varphi=x|m\rangle+y|-m\rangle$ the conservation of $S_z$ allows only the terms
+\[
+ V(\varphi)=g\,(|x|^4+|y|^4)+2h\,|x|^2|y|^2 ,
+\]
+with $g=V(|m\rangle)$. As in the proof of Theorem~\ref{hexagon}, a component $\delta_{m'}$ is coupled to $\delta_{\pm m}$ only for $m'=\pm m$ or $m'=\pm3m$, and the last case is excluded by $s<3m$. So $x$ and $y$ satisfy a closed system, the one of a mixture of 2 gases with equal densities. With the density equal to $1$ in our units, each of the components has $|x|^2=|y|^2=1/2$. The derivatives of the 2 chemical potentials form the matrix with entries $g,h,h,g$, and the common density gives a factor $\frac12$. So the eigenvalues
+\[
+ c^2=\frac{g+h}2 ,\qquad c_z^2=\frac{g-h}2
+\]
+are the squares of the speeds. The first eigenvector is the density, and the second one is the difference $|x|^2-|y|^2$, which is conjugate to the relative phase, and so to the rotations about the $z$ axis.
+\end{proof}
+
+The square of the speed $c_z$ is positive if $g>h$, which is the condition for the mixing of 2 gases. For the sodium atom, with $s=1$ and $m=1$, the state $z$ is the polar state, rotated by a right angle. The theorem gives the known relation between the speeds of the density and of the spin found in~\cite{H,OM}. For $s=3$ there are 2 cases, $m=3$ and $m=2$. The second one is the octahedron.
+
+\begin{center}
+\begin{tikzpicture}[scale=6.6,font=\small]
+\draw[magenta,very thick] (0,0)--(.741,0);
+\draw[blue,very thick] (.741,0)--(.741,.690);
+\draw[black,very thick] (0,0)--(.741,.690);
+\draw[black!50] (.70,0)--(.70,.041)--(.741,.041);
+\node[below] at (.37,-.01) {$c=0.741$, density};
+\node[right] at (.75,.34) {$c_z=0.690$, axial spin};
+\node[left] at (.35,.39) {$c_F=1.012$, strong field};
+\draw[brown,very thick] (0,0)--(0,.273);
+\node[left] at (-.01,.14) {$c_\perp=0.273$};
+\end{tikzpicture}
+\end{center}
+
+For chromium $c_F/c_\perp=3.7$, so the transverse waves of spin are much slower than the others. All the numbers in the picture are for the central values of the scattering lengths. The sum of the squares does not depend on $a_0,a_2,a_4$, and this makes it a good test. If a wave of density and an axial wave of spin are observed at the same density, and they do not satisfy the relation, then the state is not the hexagon, or the mean field theory fails.
+
+The axial wave has a second meaning. It tells how much field is needed to destroy the hexagon, if the axis of the hexagon and the field are parallel.
+
+\begin{prop}\label{field}
+In a field along the axis of $z=(|m\rangle+|-m\rangle)/\sqrt2$, with Zeeman energy $p\geq0$ per unit of spin and with $c_z^2>0$, the lowest energy among the combinations of $|m\rangle$ and $|-m\rangle$ is attained for the magnetization
+\[
+ \langle S_z\rangle=\frac{m^2p}{c_z^2}
+\]
+when $mp\leq c_z^2$, and for the state $|m\rangle$ when $mp\geq c_z^2$.
+\end{prop}
+
+\begin{proof}
+We put $|x|^2=(1+\sigma)/2$ and $|y|^2=(1-\sigma)/2$. The energy per atom is
+\[
+ \frac14\big(g(1+\sigma^2)+h(1-\sigma^2)\big)-pm\sigma=\frac{g+h}4+\frac{c_z^2}2\,\sigma^2-pm\sigma ,
+\]
+and the minimum over $\sigma\in[-1,1]$ is at $\sigma=mp/c_z^2$ or at $\sigma=1$.
+\end{proof}
+
+For the hexagon this gives $p=c_z^2/3$, which is the number $p_{-3}$ in the proof of Proposition~\ref{magnet}. For chromium it is $0.1585$, slightly below the critical field $p_{-2}=0.1604$. So the first atoms which leave the state $|3\rangle$ do not go to the state $|-3\rangle$, but to $|-2\rangle$.
+
+But does the hexagon like to have its axis along the field? In a weak field $p$ in the direction $a$, a nonmagnetized state gains the energy $\frac12\chi_ap^2$, with a susceptibility $\chi_a$. From the quadratic form $H$ we obtain $\chi_a=N_{aa}/c_a^2$ for each principal axis, where $N_{aa}$ is $9$ for the axis of the hexagon and $3/2$ for the others.
+
+\begin{thm}\label{sixroot}
+In a weak magnetic field, to the leading order, a nondegenerate hexagon with contact forces turns its axis orthogonal to the field if $c_z^2>6c_\perp^2$, and parallel to the field if $c_z^2<6c_\perp^2$. The first case is equivalent to $\alpha>\frac5{12}\beta$, which is the assumption in Proposition~$\ref{magnet}$, and it holds for chromium.
+\end{thm}
+
+\begin{proof}
+We minimize ${\rm Re}\langle H\delta,\delta\rangle-2p\,{\rm Re}\langle S_az,\delta\rangle$. As $S_az$ is an eigenvector with eigenvalue $2c_a^2$, the minimum is $-p^2N_{aa}/(2c_a^2)$. For a direction with components $f_a$ the gain is the sum of the terms $f_a^2N_{aa}/(2c_a^2)$. So we compare $9/c_z^2$ with $3/(2c_\perp^2)$. By Theorem~\ref{hexagon} we have
+\[
+ c_z^2-6c_\perp^2=5\alpha-\frac{25}{12}\beta=5\left(\alpha-\frac5{12}\beta\right) .
+\]
+For chromium $\alpha=-0.0221$ and $\frac5{12}\beta=-0.0277$.
+\end{proof}
+
+So the same number decides which way the hexagon turns in a weak field, and which component appears first when a strong field is lowered. The difference is small for chromium, since $c_z/c_\perp=2.52$ and $\sqrt6=2.45$.
+
+\section{When the hexagon wins}
+
+We prove now that the hexagon is the ground state. In the formula
+\[
+ V=\kappa+7\alpha w_0+7\beta w_2+\gamma|\langle S\rangle|^2
+\]
+with $\alpha<0$, $\beta<0$ and $\gamma\geq0$, the term with $w_0$ is minimal for $7w_0=1$, and the last one for $\langle S\rangle=0$. The hexagon has both properties. What remains is to see that the hexagon has the largest possible weight $w_2$. Its value is $25/84$.
+
+For $z\in\mathbb C^7$ let $\Phi=P_2(z\otimes z)$, regarded as a vector of spin 2, and let $u(z)$ be the component of spin 1 in $\Phi\otimes z^t$, for the normalized Clebsch-Gordan decomposition. Let also $v(z)\in\mathbb C^7$ be the vector defined by
+\[
+ \langle v(z),y\rangle=\langle P_2(z\otimes z),y\otimes z\rangle .
+\]
+
+\begin{thm}\label{squares}
+For all $z\in\mathbb C^7$ we have
+\[
+ w_2(z)\,|z|^2=\frac75\,|u(z)|^2+\frac{84}{25}\,|v(z)|^2 .
+\]
+Therefore $w_2(z)\leq\frac{25}{84}$ for all unit vectors, and the hexagon attains this value.
+\end{thm}
+
+\begin{proof}
+For a vector $q$ of spin 2 let $A_j$ and $B_j$ be the squares of the norms of the components of spin $j=1,\ldots,5$ in $q\otimes z^t$ and in $q\otimes z$. The time reversal of one factor is a recoupling, and the $B_j$ are linear combinations of the $A_j$, with coefficients given by the $6j$ symbols, see~\cite{Ed}. For $j=2$ these are the numbers $5\{\begin{smallmatrix}2&3&2\\2&3&j\end{smallmatrix}\}$, and we get
+\[
+ B_2=-\frac17A_1+\frac5{14}A_2-\frac12A_3+\frac5{14}A_4+\frac5{14}A_5 .
+\]
+Now take $q=\Phi$. Then $\Phi\otimes z$ comes from $z\otimes z\otimes z$, so its components belong to the symmetric cube of $\mathbb C^7$. As a representation of $SO_3$ this cube is
+\[
+ 1+3+3+4+5+6+7+9 ,
+\]
+where each number is a spin. The spin 2 is missing, and so $B_2=0$. The sum of all the $A_j$ is $|\Phi|^2|z|^2=w_2|z|^2$. We obtain
+\[
+ 0=\frac5{14}\,w_2|z|^2-\frac12A_1-\frac67A_3 .
+\]
+Here $A_1=|u|^2$, and by the symmetry of the Clebsch-Gordan coefficients $|v|^2=\frac57A_3$. This is the identity. For $|z|=1$ the Cauchy-Schwarz inequality gives $|v(z)|\geq|\langle v(z),z\rangle|=w_2(z)$. Hence $w_2\geq\frac{84}{25}w_2^2$, and this is the bound. For the hexagon see the weights in the proof of Theorem~\ref{hexagon}.
+\end{proof}
+
+So the identity expresses the fact that 3 equal spins 3 cannot be combined symmetrically into a spin 2. We found it first by a computer search. We looked for the best constant $C$ such that $(C|z|^4-w_2)|z|^2$ is a sum of squares with rotation invariance. This is a small semidefinite program. Its solution had $C=25/84$ up to $10^{-8}$, with only 2 squares. The program \texttt{squares.py} contains a second proof, by exact computations with fractions.
+
+What happens for other spins? For an integer $s$ let $w_2$ be the weight of a pair of atoms of spin $s$ in the channel of total spin 2. The hexagon becomes the regular polygon with $2s$ vertices, which is the state $(|s\rangle+|-s\rangle)/\sqrt2$.
+
+\begin{thm}\label{allspins}
+For every integer $s\geq3$ and for every unit vector $z\in\mathbb C^{2s+1}$ we have
+\[
+ w_2(z)\leq\frac{5s(2s-1)}{(s+1)(2s+1)(2s+3)} ,
+\]
+with equality for the regular polygon with $2s$ vertices.
+\end{thm}
+
+\begin{proof}
+We represent the spin $s$ by the symmetric tensors $Z$ of order $s$ on $\mathbb C^3$ with zero traces. Up to a scalar there is only one symmetric bilinear map from the spin $s$ to the spin 2, which commutes with the rotations. It is
+\[
+ T_s(Z)_{ij}=\sum_IZ_{iI}Z_{jI}-\frac{\delta_{ij}}3\sum_{lI}Z_{lI}Z_{lI} ,
+\]
+where $I$ is a sequence of $s-1$ indices. For the polygon $Z=(e_+^{\otimes s}+e_-^{\otimes s})/\sqrt2$, with $e_\pm=(e_1\pm ie_2)/\sqrt2$, this is the diagonal matrix with entries $\frac16,\frac16,-\frac13$, and $|T_s(Z)|^2=\frac16$. On the other hand, let $C_s$ be the weight $w_2$ of the polygon. It comes only from the pairs $|s\rangle\otimes|-s\rangle$ and $|-s\rangle\otimes|s\rangle$, and the formula for the corresponding Clebsch-Gordan coefficient gives the number $C_s$ in the statement. So $w_2(Z)=6C_s|T_s(Z)|^2$ for all $Z$, and we have to prove that $|T_s(Z)|\leq|Z|^2/\sqrt6$.
+
+For $s=3$ this is Theorem~\ref{squares}. For $s>3$ we fix the last $s-3$ indices of $Z$. We obtain tensors $U_A$ of order 3, which are symmetric with zero traces, and $T_s(Z)=\sum_AT_3(U_A)$. Therefore
+\[
+ |T_s(Z)|\leq\sum_A|T_3(U_A)|\leq\frac1{\sqrt6}\sum_A|U_A|^2=\frac{|Z|^2}{\sqrt6}
+\]
+by the case $s=3$.
+\end{proof}
+
+So chromium controls all the larger integer spins, for instance $s=6$ for erbium and $s=8$ for dysprosium. The statement is false for $s=2$, where the maximum of $w_2$ is $4/7$ and the square gives only $2/7$. The program \texttt{quadrupole.py} finds the maximum numerically for $s\leq8$.
+
+We return to $s=3$. When is there equality? We need this only for real states.
+
+\begin{lem}\label{equality}
+A unit vector $z$ with $7w_0(z)=1$ and $w_2(z)=\frac{25}{84}$ is a hexagon, up to phases and rotations.
+\end{lem}
+
+\begin{proof}
+We can assume that $z=z^t$. Then $w_2(z)=\langle Qz,z\rangle^2$, where $Q$ is a real quadrupole operator with ${\rm Tr}(Q^2)=1$. We choose the axes such that
+\[
+ Q=q\,(3S_z^2-12)+r\,(S_x^2-S_y^2),\qquad 756q^2+252r^2=1 .
+\]
+The rotations by the angle $\pi$ about the 3 axes commute with $Q$, and they decompose $\mathbb C^7$ into a line, where $Q=0$, and 3 planes, which are permuted by the cyclic permutations of the axes. On the plane spanned by $|0\rangle$ and $(|2\rangle+|-2\rangle)/\sqrt2$ the eigenvalues of $Q$ satisfy
+\[
+ \lambda^2+12q\lambda-60r^2=0 ,\qquad |\lambda|\leq6|q|+\sqrt{36q^2+60r^2} .
+\]
+We compare $\lambda^2$ with $225q^2+75r^2$, which is equal to $25/84$. After taking squares, the inequality $\lambda^2\leq225q^2+75r^2$ becomes $(9q^2-r^2)^2\geq0$. So there is equality only for $r=\pm3q$, and then $Q$ is a multiple of $3S_x^2-12$ or of $3S_y^2-12$. The 2 other planes are similar. In all the cases $Q$ is a multiple of $3S_a^2-12$ for an axis $a$, and $z$ is in the eigenspace spanned by the states of spin $\pm3$ along this axis. Since $z=z^t$, the 2 coefficients have equal absolute values, and a rotation about $a$ makes them equal up to a common phase.
+\end{proof}
+
+There is a second inequality, which involves the magnetization. It will allow us to treat the case $\gamma<0$, the gas in a magnetic field, and later the magnetic forces.
+
+\begin{lem}\label{magnetic}
+For all unit vectors $z\in\mathbb C^7$, with $x=1-7w_0(z)$ and $y=\frac{25}{12}-7w_2(z)$, we have
+\[
+ x\geq\frac19\,|\langle S\rangle|^2 ,\qquad y+\frac5{12}\,x\geq\frac5{18}\,|\langle S\rangle|^2 ,
+\]
+and $x,y\geq0$. For $|3\rangle$ the first $2$ inequalities are equalities.
+\end{lem}
+
+\begin{proof}
+We have $x=1-|\langle z,z^t\rangle|^2$. The states $z$ and $z^t$ have opposite magnetizations. The projections on them differ by an operator with trace norm $2\sqrt x$, and the component of the spin along $\langle S\rangle$ has norm 3. Hence $2|\langle S\rangle|\leq6\sqrt x$, which is the first inequality. By the formula for $|\langle S\rangle|^2$ in Section 1, the second one is equivalent to
+\[
+ D=\frac{35}{12}\,w_0-2w_2+\frac{55}{18}\,w_4\geq0 .
+\]
+Let $U_{jF}$ and $T_{jF}$ be the components of spin $j$ in $P_F(z\otimes z)\otimes z^t$ and in $P_F(z\otimes z)\otimes z$. For all $z\in\mathbb C^7$ we have the identity
+\[
+ \begin{aligned}
+ D\,|z|^2={}&\frac{49}6\,|U_{12}|^2+\frac{49}{30}\,|T_{12}|^2+\left|\sqrt{\frac4{15}}\,U_{22}-\sqrt{\frac{55}9}\,U_{24}\right|^2\\
+ &+\left|\sqrt{\frac{35}{72}}\,U_{30}-\sqrt{\frac87}\,U_{32}+\sqrt{\frac{605}{126}}\,U_{34}\right|^2+\left|\sqrt{\frac{175}{72}}\,T_{30}-\sqrt{\frac{14}5}\,T_{32}\right|^2 .
+ \end{aligned}
+\]
+The program \texttt{magnetic.py} expands the 2 sides in monomials, with rational coefficients after a scaling of the basis, and finds the same 368 coefficients. This proves $D\geq0$. We know that $x\geq0$, and $y\geq0$ is Theorem~\ref{squares}. For $|3\rangle$ we have $x=1$, $y=\frac{25}{12}$ and $|\langle S\rangle|=3$.
+\end{proof}
+
+Now we can prove the result announced in the introduction. We recall that the squares of the speeds of the spin waves are $c_\perp^2=\frac32\gamma-\alpha$ and $c_z^2=9\gamma-\alpha-\frac{25}{12}\beta$, and that the modes with a gap involve $\alpha$ and $\beta$.
+
+\begin{thm}\label{ground}
+The hexagon is a minimum of $V$ on the unit sphere if and only if
+\[
+ \alpha\leq0,\qquad\beta\leq0,\qquad c_\perp^2\geq0,\qquad c_z^2\geq0 .
+\]
+If the $4$ inequalities are strict, it is the unique minimum up to phases and rotations. When $\gamma\geq0$ and $\beta<0$, the conditions reduce to $\alpha\leq0$.
+\end{thm}
+
+\begin{proof}
+If one of the inequalities fails, then $H$ has a negative eigenvalue by Theorem~\ref{hexagon}, and there are states with lower energy near the hexagon. Conversely, let $a=-\alpha\geq0$ and $b=-\beta\geq0$, and let $z_0$ be the hexagon. Then
+\[
+ V(z)-V(z_0)=a\,x+b\,y+\gamma\,|\langle S\rangle|^2 .
+\]
+For $a\leq\frac5{12}b$ we write $ax+by=\frac{12}5a\,(y+\frac5{12}x)+(b-\frac{12}5a)\,y$, and for $a\geq\frac5{12}b$ we write $ax+by=b\,(y+\frac5{12}x)+(a-\frac5{12}b)\,x$. By Lemma~\ref{magnetic} we obtain in the 2 cases
+\[
+ ax+by\geq\frac{2a}3\,|\langle S\rangle|^2 ,\qquad ax+by\geq\left(\frac a9+\frac{25b}{108}\right)|\langle S\rangle|^2 .
+\]
+Since $\gamma+\frac23a=\frac23c_\perp^2$ and $\gamma+\frac a9+\frac{25b}{108}=\frac19c_z^2$, in all the cases
+\[
+ V(z)-V(z_0)\geq\min\left(\frac{2c_\perp^2}3,\frac{c_z^2}9\right)|\langle S\rangle|^2\geq0 .
+\]
+If the 4 inequalities are strict and $V(z)=V(z_0)$, then $\langle S\rangle=0$, so $x=y=0$, and $z$ is a hexagon by Lemma~\ref{equality}. The last statement is clear from the formulas for $c_\perp^2$ and $c_z^2$.
+\end{proof}
+
+So for the hexagon a local minimum is a global one. The inequality in the proof is the best possible, since it becomes an equality to the second order when $z$ moves away from $z_0$ along the vectors $S_az_0$. We will use it with magnetic forces.
+
+By Proposition~\ref{abc} the condition $\alpha\leq0$ is $11a_0\leq21a_4-10a_6$, while $\beta<0$ means $11a_2<18a_4-7a_6$ and $\gamma\geq0$ means $a_4\leq a_6$. With the older values $a_4=58$ and $a_6=112$ from~\cite{W} the limit was at $a_0=8.9$. The authors of~\cite{dP} compared their value $13.5$ with the phases computed at that time, and concluded that the ground state is cyclic rather than polar, where polar means the hexagon in our language. With $a_4=64$ and $a_6=102.5$ the limit is at $29.0$ and the conclusion changes.
+
+The next picture shows the limit $\alpha=0$ in the plane of $a_0$ and $a_4$, for $a_6=102.5$, and the rectangle given by the error bars.
+
+\begin{center}
+\begin{tikzpicture}[x=.17cm,y=.24cm,>=stealth,font=\small]
+\fill[magenta!12] (-8,52)--(6.09,52)--(44.27,72)--(-8,72)--cycle;
+\draw[magenta,very thick] (6.09,52)--(44.27,72);
+\draw[->] (-8,52)--(51,52) node[right] {$a_0$};
+\draw[->] (-8,52)--(-8,73.5) node[above] {$a_4$};
+\foreach \x in {0,10,20,30,40} \draw (\x,52.25)--(\x,51.75) node[below] {$\x$};
+\foreach \y in {56,60,64,68,72} \draw (-7.6,\y)--(-8.4,\y) node[left] {$\y$};
+\draw[blue,thick] (3,60) rectangle (24.5,68);
+\fill[blue] (13.5,64) circle (.09cm);
+\node[magenta] at (3,70.2) {hexagon, 4 sounds};
+\node at (38,58) {neighbors};
+\node[blue] at (13.5,58.7) {measured};
+\end{tikzpicture}
+\end{center}
+
+For $a_4=56$, which is the value listed in the review~\cite{Ch}, the limit is at $13.7$, very close to $a_0$. The position of real chromium depends on $a_4$ in an essential way.
+
+\begin{cor}\label{chromium}
+Let $a_6=102.5$ and $a_2=-7$. The hexagon is the unique ground state for all $a_4$ in the interval $[60,68]$ and all $a_0<21.3$. For $a_4=64$ it is a ground state exactly for $a_0\leq29$, and for $a_4=56$ exactly for $a_0\leq13.7$, up to the rounding of the last number.
+\end{cor}
+
+\begin{proof}
+The limit $(21a_4-10a_6)/11$ is $21.36$ for $a_4=60$ and $13.73$ for $a_4=56$, and it increases with $a_4$. In this range $18a_4-7a_6>0>11a_2$, and $a_4<a_6$.
+\end{proof}
+
+How large are the differences of energy? The next table contains some symmetric states of chromium, with their magnetization and the value of $V$, in units of $c_*^2$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+state&$7w_0$&$7w_2$&$|\langle S\rangle|$&$V$\\
+\hline
+hexagon&$1$&$25/12$&$0$&$0.549$\\
+\hline
+line $|0\rangle$&$1$&$4/3$&$0$&$0.599$\\
+\hline
+$|1\rangle$&$0$&$2$&$1$&$0.612$\\
+\hline
+octahedron&$1$&$0$&$0$&$0.688$\\
+\hline
+$|2\rangle$&$0$&$0$&$2$&$0.850$\\
+\hline
+$|3\rangle$&$0$&$0$&$3$&$1.025$\\
+\hline
+\end{tabular}
+\end{center}
+
+The hexagon wins because it has the maximal value of both $w_0$ and $w_2$. The largest gain, with respect to the magnetized state $|3\rangle$, comes from the magnetization, since $9\gamma=0.315$ is more than half of the total difference $0.476$.
+
+The same method solves another problem, the one of the critical field in Section 1.
+
+\begin{thm}\label{saturation}
+Assume that $\beta\leq0$ and $\gamma\geq0$. In a magnetic field with Zeeman energy $p\geq0$ per unit of spin, the magnetized state $|3\rangle$ is a ground state exactly for
+\[
+ p\geq3\gamma-\frac56\beta+\frac13\max\left(\frac5{12}\beta-\alpha,0\right) .
+\]
+This is the largest of the numbers $p_{-2}$ and $p_{-3}$ from the proof of Proposition~$\ref{magnet}$.
+\end{thm}
+
+\begin{proof}
+Let $\sigma=9-|\langle S\rangle|^2$. By Lemma~\ref{magnetic} we have $7w_0\leq\frac19\sigma$ and $7w_2\leq\frac5{18}\sigma-\frac5{12}\cdot7w_0$. Therefore
+\[
+ g_6-V(z)=\gamma\sigma-7\alpha w_0-7\beta w_2\leq\left(\gamma-\frac5{18}\beta+\frac19\max\left(\frac5{12}\beta-\alpha,0\right)\right)\sigma .
+\]
+Now $\sigma\leq9-\langle S_zz,z\rangle^2\leq6\,(3-\langle S_zz,z\rangle)$. If $p'$ is the number in the statement, then the energy $\frac12V-p\langle S_zz,z\rangle$ of $z$ minus the energy of $|3\rangle$ is at least $(p-p')(3-\langle S_zz,z\rangle)$, and this is positive or zero for $p\geq p'$. For $p<p'$ one of the components $\delta_{-2}$ and $\delta_{-3}$ has a negative cost, by the proof of Proposition~\ref{magnet}.
+\end{proof}
+
+What is the state just below the critical field? For chromium the first component which appears is $|-2\rangle$. A combination of $|3\rangle$ and $|-2\rangle$ corresponds to the zeros of a polynomial $\zeta^5-r$, with a last zero at infinity. This is a pyramid with 6 vertices, whose base is a regular pentagon.
+
+\begin{prop}\label{pyramid}
+Among the combinations of $|3\rangle$ and $|-2\rangle$, for $p$ below $p_{-2}$ and close to it, the lowest energy in the field $p$ is attained for the magnetization
+\[
+ \langle S_z\rangle=3-\frac{3\,(p_{-2}-p)}{3\gamma-\beta} ,\qquad p_{-2}=3\gamma-\frac56\beta .
+\]
+\end{prop}
+
+\begin{proof}
+Let $x$ be the weight of $|-2\rangle$. As in Proposition~\ref{field}, the energy is $\frac12\big((1-x)^2g_6+x^2g'+2x(1-x)h\big)-p\,(3-5x)$, with $g'=V(|-2\rangle)=\kappa+4\gamma$ and with $g_6-h=5p_{-2}$. The derivative is $0$ for $x\,(g_6+g'-2h)=5(p_{-2}-p)$, and $g_6+g'-2h=10p_{-2}-5\gamma=\frac{25}3(3\gamma-\beta)$.
+\end{proof}
+
+The next picture shows the magnetization of the ground state of chromium, computed by minimization over all the states. We see 3 regimes. Up to $p=0.03$ the state is a deformed hexagon, with the field in its plane. Then all the 7 components are present and the curve is a straight line. For $p$ between $0.135$ and $0.160$ we have the pyramid of the proposition.
+
+\begin{center}
+\begin{tikzpicture}[x=52cm,y=1.15cm,>=stealth,font=\small]
+\draw[->] (0,0)--(.2,0) node[right] {$p/c_*^2$};
+\draw[->] (0,0)--(0,3.5) node[above] {$|\langle S\rangle|$};
+\foreach \x in {.04,.08,.12,.16} \draw (\x,.06)--(\x,-.06) node[below] {$\x$};
+\foreach \y in {1,2,3} \draw (.0015,\y)--(-.0015,\y) node[left] {$\y$};
+\draw[black!40,dashed] (.031,0)--(.031,3.2) (.135,0)--(.135,3.2);
+\draw[magenta,very thick] plot coordinates {(0.000,0.0000) (0.010,0.2000) (0.020,0.3934) (0.030,0.5715) (0.040,0.7575) (0.050,0.9468) (0.060,1.1362) (0.070,1.3255) (0.080,1.5149) (0.090,1.7043) (0.100,1.8936) (0.110,2.0830) (0.120,2.2724) (0.130,2.4617) (0.135,2.5563) (0.140,2.6438) (0.145,2.7313) (0.150,2.8187) (0.155,2.9062) (0.160,3.0000)};
+\draw[magenta,very thick] (.1604,3)--(.19,3);
+\node at (.0165,2.6) {hexagon}; \node at (.1515,1.2) {pyramid}; \node at (.178,2.7) {magnetized};
+\end{tikzpicture}
+\end{center}
+
+So when the field is lowered the polyhedra change one after the other. The 6 points of Majorana are together at a pole in the strong field. Then 5 of them leave the pole and form a pentagon, and in zero field all the 6 points are on a great circle. The formula of the proposition gives the last part of the curve exactly. The transitions at $0.03$ and at $0.135$ are numerical observations. At the peak density of the experiment that we discuss in Section 9, they correspond to fields of $0.05$ and $0.22$ mG.
+
+\section{Can one hear polyhedra?}
+
+The polyhedra appeared in our project once before, with quantum symmetries~\cite{As}. Here they come from atoms. Kac~\cite{K} asked if one can hear the shape of a drum. In our case the drum is a uniform gas, and the shape is hidden in the internal space. We suppose that we can measure all the speeds of sound, and we want to find the state.
+
+First we list the states which are stationary for all the values of the scattering lengths. They are called inert, and they were found by Yip~\cite{Y} and by M\"akel\"a and Suominen~\cite{MS}. For spin 3 they are the states $|3\rangle,|2\rangle,|1\rangle$, the state $|0\rangle$, which corresponds to 2 opposite points with multiplicity 3, the hexagon, and the octahedron $(|2\rangle-|-2\rangle)/\sqrt2$.
+
+\begin{prop}\label{list}
+The speeds of the inert states without magnetization, when these states are nondegenerate, are given by the following formulas.
+
+\medskip
+\centerline{\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{|c|c|c|}
+\hline
+state&density&spin\\
+\hline
+line $|0\rangle$&$\kappa+\alpha+\frac43\beta$&$6\gamma-\alpha-\beta$, double\\
+\hline
+octahedron&$\kappa+\alpha$&$4\gamma-\alpha$, triple\\
+\hline
+hexagon&$\kappa+\alpha+\frac{25}{12}\beta$&$\frac32\gamma-\alpha$, double, and $9\gamma-\alpha-\frac{25}{12}\beta$\\
+\hline
+\end{tabular}}
+
+\medskip\noindent
+The entries are the squares of the speeds.
+\end{prop}
+
+\begin{proof}
+The weights $(7w_0,7w_2)$ are $(1,\frac43)$ for the line and $(1,0)$ for the octahedron, and $\langle S\rangle=0$. This gives the first column. The vectors $S_az$ are eigenvectors of $H$ by symmetry, and the eigenvalues are computed as for the hexagon. For the line $S_zz=0$. For the octahedron we can also use Theorem~\ref{pyth} with $m=2$, because $V(|2\rangle)=\kappa+4\gamma$.
+\end{proof}
+
+The line is in the table for its symmetry only, because it is never stable. Indeed, if we add to $|0\rangle$ a small real component along the pairs $|\pm2\rangle$ or $|\pm3\rangle$, of size $\epsilon$, then the state remains real and only $w_2$ changes. The energy $V/2$ changes by $2\beta\epsilon^2$ in the first case and by $-3\beta\epsilon^2$ in the second one. For the octahedron the situation is good, since $w_0$ is maximal and $w_2=0$, so it is a ground state for $\alpha\leq0\leq\beta$ and $\gamma\geq0$. So the answer to our question is simple for the inert states without magnetization.
+
+\begin{thm}\label{hear}
+Among the inert states of spin $3$ without magnetization, only the octahedron and the hexagon can be nondegenerate. Up to accidental equalities, the multiplicities of their speeds of sound are $1+3$ for the octahedron and $1+1+2$ for the hexagon. So these multiplicities determine the polyhedron.
+\end{thm}
+
+\begin{proof}
+For the line, one of the numbers $2\beta$ and $-3\beta$ is negative or both are $0$, and this excludes the nondegenerate case. The rest follows from Theorem~\ref{inert} and from Proposition~\ref{list}.
+\end{proof}
+
+The magnetized states $|3\rangle,|2\rangle,|1\rangle$ have one sound, and a wave with $\omega$ proportional to $k^2$.
+
+For real chromium the question is more delicate, because the neighbors of the hexagon are not inert. They depend on continuous parameters. For $\alpha>0$ small the state with lowest energy, which we find numerically in agreement with~\cite{DH,KUs}, is
+\[
+ z_\eta=\sqrt{\frac{1-\eta}4}\,\big(|2\rangle+|-2\rangle\big)+i\,\sqrt{\frac{1+\eta}2}\,|0\rangle ,\qquad \eta=\frac\beta{4\beta-3\alpha} .
+\]
+It is called the phase $B$ there. It exists for $\beta<0<\gamma$ and $\alpha\geq0$, it has no magnetization, and it is not real. Its 6 points are the 2 poles, 2 points in the northern hemisphere, and 2 points in the southern hemisphere, which are obtained from the first ones by a rotation of a right angle and a reflection. We call it the neighbor. For still larger $a_0$ a weakly magnetized phase appears.
+
+\begin{prop}\label{neighbor}
+Let $\beta<0<\gamma$, and assume that the neighbor $z_\eta$ has positive energy. It is nondegenerate for
+\[
+ 0<\alpha<\alpha_* ,\qquad \alpha_*=\frac{3\beta\gamma}{2\beta-3\gamma} ,
+\]
+and then it has $4$ sounds. The squares of the speeds are $c^2=\kappa+\frac{25}{12}\beta+\frac14\alpha\eta$ for the density, $c_z^2=\alpha\eta+2\gamma(1-\eta)$ for the axial spin, and
+\[
+ c_\perp^2=(5+\eta)\left(\gamma-\frac{2\alpha\beta}{3(\alpha+\beta)}\right)
+\]
+for the transverse spin, which is double. The speed $c_\perp$ vanishes at $\alpha=\alpha_*$.
+\end{prop}
+
+\begin{proof}
+The density speed is given by Corollary~\ref{density} and by the energy of this state, which is in~\cite{KUs}. The state is invariant, up to a phase, under the rotation of a right angle about $z$ followed by the time reversal. This symmetry exchanges the $2$ transverse directions, so the $2$ transverse speeds are equal, and it does not allow a mixing with the axial wave. Let
+\[
+ b_j=\frac{|j\rangle+|-j\rangle}{\sqrt2} ,\qquad t^2=\frac{1+\eta}{1-\eta} ,\qquad l=\frac1{\sqrt{1+t^2}} ,
+\]
+so that $z_\eta=l\,(b_2+it\,|0\rangle)$. The rotations by $\pi$ about the 3 axes decompose $\mathbb C^7$, and $H$ preserves the parts. On the real space spanned by $z_\eta$, $h=l(tb_2-i|0\rangle)$, $S_zz_\eta$ and by $i$ times these vectors, the eigenvalues of $H$ are $2c^2$, $-\frac{2\beta(1-\eta^2)}{3\eta}$, $2(\alpha\eta+2\gamma(1-\eta))$ and $0,2\alpha,0$. This gives $c_z$.
+
+The vector $S_xz_\eta$ belongs to the real space spanned by $b_3,b_1,ib_3,ib_1$, where $H$ has the null vector $iS_xz_\eta$. We have $|S_xz_\eta|^2=5+\eta$. To compute $\langle H^{-1}S_xz_\eta,S_xz_\eta\rangle$ we can use any complement of the null vector. We take the span of the first 3 basis vectors, where $S_xz_\eta$ acts as the vector $w=l\,(\frac{\sqrt6}2,\frac{\sqrt{10}}2,0)$ and $H$ is the matrix
+\[
+ M=-\frac{l^2}{12}\begin{pmatrix}36\beta t^2+15\beta-36\gamma&\sqrt{15}\,(5\beta-12\gamma)&0\\ \sqrt{15}\,(5\beta-12\gamma)&5\,(5\beta-12\gamma)&10\beta t\\ 0&10\beta t&5\beta\,(4t^2-5)\end{pmatrix} .
+\]
+Theorem~\ref{speeds} gives $c_\perp^2=(5+\eta)/(2\langle M^{-1}w,w\rangle)$, and this is the formula in the statement. The first 2 principal minors of $M$ are positive, the second one being $\frac54\beta t^2(5\beta-12\gamma)l^4$, and the determinant is
+\[
+ -\frac{25}9\,\beta^2t^2l^6\,\big((3\beta-9\gamma)\,t^2-5\beta+12\gamma\big) .
+\]
+As $\alpha$ increases from $0$, the number $t^2$ decreases from $\frac53$ to $1$, and the first zero of the determinant is at $\alpha=\alpha_*$.
+\end{proof}
+
+The number $\alpha_*$ is known. Kawaguchi and Ueda~\cite{KUs} found an equivalent formula for the end of the phase $B$, as a description of their numerical results. Here it appears as the point where a sound becomes infinitely slow. The formulas of the proposition are checked by \texttt{neighbor.py}.
+
+So the multiplicities for the hexagon and for its neighbor are the same, and we have to look at the numbers. The following picture shows the speeds against $a_0$, for the other scattering lengths of chromium. The double speeds are drawn with thick lines.
+
+\begin{center}
+\begin{tikzpicture}[x=.145cm,y=7.2cm,>=stealth,font=\small]
+\draw[->] (-10,0)--(73,0) node[right] {$a_0$};
+\draw[->] (-10,0)--(-10,.88) node[above] {speed$/c_*$};
+\foreach \x in {0,10,20,30,40,50,60} \draw (\x,.01)--(\x,-.01) node[below] {$\x$};
+\foreach \y in {.2,.4,.6,.8} \draw (-9.6,\y)--(-10.4,\y) node[left] {$\y$};
+\draw[black!40,dashed] (29,0)--(29,.86) (49.527,0)--(49.527,.86);
+\draw[black!30] (13.5,0)--(13.5,.86);
+\draw[brown,line width=2pt] plot coordinates {(-10.000,0.3290) (-7.000,0.3224) (-4.000,0.3157) (-1.000,0.3088) (2.000,0.3018) (5.000,0.2946) (8.000,0.2872) (11.000,0.2797) (14.000,0.2719) (17.000,0.2639) (20.000,0.2557) (23.000,0.2471) (26.000,0.2383) (29.000,0.2291)};
+\draw[blue,thick] plot coordinates {(-10.000,0.7135) (-7.000,0.7105) (-4.000,0.7075) (-1.000,0.7045) (2.000,0.7014) (5.000,0.6983) (8.000,0.6953) (11.000,0.6922) (14.000,0.6891) (17.000,0.6860) (20.000,0.6828) (23.000,0.6797) (26.000,0.6765) (29.000,0.6733)};
+\draw[magenta,thick] plot coordinates {(-10.000,0.7183) (-7.000,0.7212) (-4.000,0.7242) (-1.000,0.7272) (2.000,0.7301) (5.000,0.7330) (8.000,0.7359) (11.000,0.7388) (14.000,0.7417) (17.000,0.7446) (20.000,0.7475) (23.000,0.7504) (26.000,0.7532) (29.000,0.7560)};
+\draw[blue,thick] plot coordinates {(29.001,0.2291) (31.001,0.2318) (33.001,0.2343) (35.001,0.2366) (37.001,0.2388) (39.000,0.2408) (41.000,0.2428) (43.000,0.2445) (45.000,0.2462) (46.500,0.2474) (47.500,0.2482) (48.300,0.2488) (48.900,0.2493) (49.300,0.2496) (49.450,0.2497) (49.527,0.2497)};
+\draw[magenta,thick] plot coordinates {(29.001,0.7560) (31.001,0.7562) (33.001,0.7563) (35.001,0.7564) (37.001,0.7565) (39.000,0.7566) (41.000,0.7566) (43.000,0.7567) (45.000,0.7568) (46.500,0.7569) (47.500,0.7569) (48.300,0.7569) (48.900,0.7569) (49.300,0.7569) (49.450,0.7570) (49.527,0.7570)};
+\draw[brown,line width=2pt] plot coordinates {(29.001,0.4287) (31.001,0.4160) (33.001,0.4017) (35.001,0.3856) (37.001,0.3670) (39.000,0.3453) (41.000,0.3195) (43.000,0.2879) (45.000,0.2473) (46.500,0.2073) (47.500,0.1726) (48.300,0.1363) (48.900,0.0985) (49.300,0.0597) (49.450,0.0349) (49.527,0.0000)};
+\draw[magenta,thick] (49.527,.757)--(70,.757);
+\draw[brown,thick] plot coordinates {(50,.5209) (55,.522) (60,.523) (70,.5245)};
+\node at (9,.82) {hexagon}; \node at (39,.82) {neighbor}; \node at (61,.82) {magnetized};
+\node[blue] at (3,.655) {axial}; \node[brown] at (3,.35) {transverse};
+\end{tikzpicture}
+\end{center}
+
+What happens at $a_0=29$? We can prove that the state must jump, without knowing which state wins on the other side.
+
+\begin{prop}\label{jump}
+Let $\beta<0\leq\gamma$. For $\alpha<0$ every ground state has $7w_0=1$, and for $\alpha>0$ every ground state has $7w_0\leq\frac14\eta<\frac1{16}$.
+\end{prop}
+
+\begin{proof}
+The first statement is in Theorem~\ref{ground}. For $\alpha>0$ and a ground state $z$, Theorem~\ref{squares} gives $V(z)\geq\kappa+\frac{25}{12}\beta+7\alpha w_0(z)$. On the other hand $V(z)\leq V(z_\eta)=\kappa+\frac{25}{12}\beta+\frac14\alpha\eta$, and $0<\eta<\frac14$.
+\end{proof}
+
+So the energy is continuous and the state is not. The speeds of the spin waves jump too, but there is a coincidence. The double speed of the hexagon and the simple axial speed of the neighbor have the same value at the transition.
+
+\begin{thm}\label{transition}
+In the limit $\alpha\to0$, with $\beta<0<\gamma$, the density speed of the hexagon is equal to that of the neighbor, and the transverse speed of the hexagon is equal to the axial speed of the neighbor. The common values are
+\[
+ c^2=\kappa+\frac{25}{12}\beta ,\qquad c_\perp^2=c_z^2=\frac32\gamma .
+\]
+\end{thm}
+
+\begin{proof}
+For $\alpha=0$ we have $\eta=1/4$. The formulas in Theorem~\ref{hexagon} and Proposition~\ref{neighbor} give the 2 values.
+\end{proof}
+
+Exactly at $\alpha=0$ the energy depends only on $w_2$ and on the magnetization, and it has a larger set of minima, which contains the 2 states. There the spectrum has additional sounds, with speed squared $-\frac54\beta$. They come from the double gap of the hexagon, which closes, and from the mode $h$ of the neighbor. So at this point the hexagon has 6 sounds and the neighbor 5.
+
+In the neighbor phase of chromium, with $a_4=64$, the axial and the transverse speeds become equal at $a_0=45.05$, where $\alpha=\beta\gamma/(\beta-\gamma)$. The transverse speed vanishes at $a_0=49.53$. The forces no longer resist a small transverse magnetization, and the next phase is magnetized. There we find numerically 2 sounds, with speeds about $0.52$ and $0.76$, and one wave with $\omega$ proportional to $k^2$, in agreement with the counting rule of~\cite{Hi,WM}.
+
+So how can we hear that chromium is a hexagon? We can count the sounds. If there are 4, we can use the theorem of Pythagoras, which holds with the simple speeds $c,c_z$ of the hexagon. For the neighbor of chromium the sum $c^2+c_z^2$ is between $0.62$ and $0.64$ in the units of $c_*^2$, very far from $c_F^2=1.025$.
+
+\section{The effect of the dipoles}
+
+We add the magnetic forces. Two atoms with spins $S,S'$ at distance $r$, in the direction of a unit vector $\nu$, have the energy
+\[
+ \frac{3\,a_{dd}}{9\,r^3}\big(S\cdot S'-3\,(S\cdot\nu)(S'\cdot\nu)\big) ,
+\]
+in our units, where $a_{dd}$ is the dipolar length for magnetized atoms, as in~\cite{LO}. For chromium $a_{dd}=15.3$, and the ratio $a_{dd}/a_6$ is $0.150(6)$, see~\cite{Ch}. We use the value $0.150$. After a Fourier transform, a magnetization with wave vector $k$ and components $s_a$ per atom has the energy per atom
+\[
+ \frac d2\sum_{ab}\big(3\nu_a\nu_b-\delta_{ab}\big)s_as_b ,\qquad \nu=\frac k{|k|},\qquad d=\frac{4\pi na_{dd}}9 .
+\]
+As a check, for a gas magnetized along an axis at angle $\theta$ from $k$ we have fluctuations $s=3\rho$ of the magnetization for a fluctuation $\rho$ of the density, and we recover the known formula
+\[
+ c_F^2(\theta)=g_6+9d\,(3\cos^2\theta-1) .
+\]
+For chromium this gives the ratio $1.24$ between the speeds along and across the field. In our units $d=0.0171$. This is half of $\gamma$, so the dipoles are not a small correction for the spin.
+
+The magnetic energy depends only on the magnetization. A uniform gas with $\langle S\rangle=0$ remains stationary, and its energy does not change. For the waves the change is simple to describe.
+
+\begin{thm}\label{dipoles}
+Let $z$ be a nondegenerate state with $\langle S\rangle=0$, such that the nonzero vectors among the $S_az$ are orthogonal to each other and are eigenvectors of $H$, with eigenvalues $2c_a^2$. With magnetic forces, the density sound and the branches with a gap do not change. The branches of the spin are given by
+\[
+ \omega^2=e\,(e+2\lambda) ,
+\]
+where $e=\frac12k^2$ and $\lambda$ goes over the eigenvalues of the symmetric matrix
+\[
+ C_{ab}(\nu)=c_a^2\,\delta_{ab}+d\,\sqrt{N_{aa}N_{bb}}\,\big(3\nu_a\nu_b-\delta_{ab}\big) .
+\]
+In particular, when $C(\nu)$ is positive the squares of the speeds of the spin waves are its eigenvalues.
+\end{thm}
+
+\begin{proof}
+At first order the magnetization of $z+\delta$ has components $s_a=2{\rm Re}\langle\delta,S_az\rangle$. So for a wave in the direction $\nu$ the operator $H$ is replaced by $H+M$, where
+\[
+ M\delta=2d\sum_{ab}(3\nu_a\nu_b-\delta_{ab})\,{\rm Re}\langle\delta,S_az\rangle\,S_bz .
+\]
+The operator $M$ vanishes on the orthogonal of the space $W_0$ spanned by the vectors $S_az$, and it preserves $W_0$. The space $iW_0$ is orthogonal to $W_0$, because $\langle S\rangle=0$, and $H$ vanishes on it. Thus $W_0+iW_0$ is invariant under $H+M$ and under the multiplication by $i$, and so is its orthogonal, where nothing changes. In the orthonormal basis $S_az/\sqrt{N_{aa}}$ the matrix of $H+M$ on $W_0$ is $2C(\nu)$, and the equation $i\partial_t\delta=(e+H+M)\delta$ gives $\omega^2=e(e+2\lambda)$.
+\end{proof}
+
+This is similar to the splitting of longitudinal and transverse waves in a polar crystal. The density sound does not feel the magnetic forces at all, although in a strong field it is the only sound and it depends on the direction. Let us look at our polyhedra.
+
+\begin{cor}\label{octadipoles}
+In the octahedron the speeds of the $3$ spin waves do not depend on the direction of the wave. The magnetic forces split them into a longitudinal one, with $c^2=4\gamma-\alpha+8d$, and $2$ transverse ones, with $c^2=4\gamma-\alpha-4d$.
+\end{cor}
+
+\begin{proof}
+Here $N_{aa}=4$ for all $a$, so $C(\nu)=(4\gamma-\alpha-4d)\,1+12d\,\nu\nu^t$.
+\end{proof}
+
+The hexagon has $N=(\frac32,\frac32,9)$, and the anisotropy is much larger for the axial wave. For a wave in the plane of the axis of the hexagon and of the $x$ axis, at angle $\theta$ from the axis of the hexagon, one speed is constant, with $c^2=c_\perp^2-\frac32d$. The 2 others are the eigenvalues of
+\[
+ \begin{pmatrix}c_\perp^2+\frac32d\,(3\sin^2\theta-1)&\frac{9\sqrt6}2d\,\sin\theta\cos\theta\\[4pt] \frac{9\sqrt6}2d\,\sin\theta\cos\theta&c_z^2+9d\,(3\cos^2\theta-1)\end{pmatrix} .
+\]
+For $\theta=0$ the squares of the speeds are $c_z^2+18d$ and $c_\perp^2-\frac32d$, twice. For $\theta=\frac\pi2$ they are $c_z^2-9d$, $c_\perp^2+3d$ and $c_\perp^2-\frac32d$. For the other angles the axial wave and one of the transverse waves are mixed.
+
+The next picture shows the 4 speeds for chromium. The fast spin wave is faster than the density wave for small angles, and slower for large angles, and the 2 speeds are equal at about 48 degrees. The transverse speeds are equal only along the axis. The anisotropy of the fast spin wave is larger than the one in a strong field. The ratio between its largest and its smallest speed is $1.56$, compared to $1.24$ for the magnetized gas. The dashed line is the speed $c_F(\theta)$ in a gas magnetized along the axis.
+
+\begin{center}
+\begin{tikzpicture}[x=.098cm,y=5.4cm,>=stealth,font=\small]
+\draw[->] (0,0)--(97,0) node[right] {$\theta$};
+\draw[->] (0,0)--(0,1.3) node[above] {speed$/c_*$};
+\foreach \x in {0,30,60,90} \draw (\x,.015)--(\x,-.015) node[below] {$\x$};
+\foreach \y in {.4,.8,1.2} \draw (.6,\y)--(-.6,\y) node[left] {$\y$};
+\draw[magenta,very thick] (0,.7413)--(90,.7413);
+\draw[brown,very thick] plot coordinates {(0.000,0.2214) (7.500,0.2214) (15.000,0.2214) (22.500,0.2214) (30.000,0.2214) (37.500,0.2214) (45.000,0.2214) (52.500,0.2214) (60.000,0.2214) (67.500,0.2214) (75.000,0.2214) (82.500,0.2214) (90.000,0.2214)};
+\draw[brown,very thick] plot coordinates {(0.000,0.2214) (7.500,0.2225) (15.000,0.2258) (22.500,0.2315) (30.000,0.2395) (37.500,0.2499) (45.000,0.2629) (52.500,0.2784) (60.000,0.2961) (67.500,0.3152) (75.000,0.3340) (82.500,0.3489) (90.000,0.3548)};
+\draw[blue,very thick] plot coordinates {(0.000,0.8849) (7.500,0.8809) (15.000,0.8691) (22.500,0.8498) (30.000,0.8238) (37.500,0.7919) (45.000,0.7555) (52.500,0.7160) (60.000,0.6754) (67.500,0.6361) (75.000,0.6016) (82.500,0.5766) (90.000,0.5673)};
+\draw[black,thick,dashed] plot coordinates {(0,1.1543) (7.5,1.1509) (15,1.1409) (22.5,1.1247) (30,1.1033) (37.5,1.0778) (45,1.0497) (52.5,1.0209) (60,0.9933) (67.5,0.9689) (75,0.9498) (82.5,0.9376) (90,0.9334)};
+\node[right] at (91,.955) {strong field};
+\node[right,magenta] at (91,.741) {density};
+\node[right,blue] at (91,.567) {spin};
+\node[right,brown] at (91,.355) {spin};
+\node[right,brown] at (91,.221) {spin};
+\end{tikzpicture}
+\end{center}
+
+At the ends of the interval in the picture we have again right triangles.
+
+\begin{thm}\label{pythdip}
+In the hexagon with magnetic forces, for every direction $\nu$ at angle $\theta$ from the axis we have
+\[
+ c^2+C_{zz}(\nu)=c_F^2(\theta) .
+\]
+For $\theta=0$ and for $\theta=\pi/2$ the number $C_{zz}(\nu)$ is the square of the speed of the axial spin wave, and so the theorem of Pythagoras holds exactly. For all $\theta$, the largest speed $c_1$ of the spin waves satisfies $c^2+c_1^2\geq c_F^2(\theta)$.
+\end{thm}
+
+\begin{proof}
+We have $C_{zz}=c_z^2+9d(3\cos^2\theta-1)$, and $c^2+c_z^2=g_6$ by Theorem~\ref{pyth}. For $\theta=0,\pi/2$ the matrix $C(\nu)$ has no terms which mix the $z$ axis with the others. The last statement holds because the largest eigenvalue of a symmetric matrix is at least equal to each of its diagonal entries.
+\end{proof}
+
+How strong can the magnetic forces be? For $\nu$ orthogonal to an axis $a$, a magnetization along $a$ has the energy $-\frac d2s_a^2$, and for all $\nu$ the magnetic energy is at least $-\frac d2|s|^2$. The contact energy contains the term $\frac\gamma2|s|^2$. So the least favorable effect of the dipoles is to replace $\gamma$ by $\gamma-d$. For the hexagon this gives $c_\perp^2-\frac32d$ and $c_z^2-9d$ as the smallest values of the 2 types of squares of speeds. We define the critical strength
+\[
+ d_*=\min\left(\frac{2c_\perp^2}3,\frac{c_z^2}9\right)=\gamma+\min\left(-\frac23\alpha,-\frac19\alpha-\frac{25}{108}\beta\right) .
+\]
+This number is in the proof of Theorem~\ref{ground}. For chromium $d_*=0.0498$, almost 3 times $d$.
+
+For the neighbor the vector $S_xz_\eta$ is not an eigenvector of $H$. The speeds can still be computed, because in the notation of Theorem~\ref{speeds} the inverse of the compression of $H^{-1}$ to $W$ changes only by the matrix of the dipoles.
+
+\begin{thm}\label{dipolesgeneral}
+Let $z$ be a nondegenerate state with $\langle S\rangle=0$, such that the nonzero vectors among the $S_az$ are orthogonal. Let $C_0$ be the matrix with eigenvalues $c_a^2$ for the contact forces, in the basis $S_az/\sqrt{N_{aa}}$. If the matrix
+\[
+ C_0+d\,\sqrt N\,(3\nu\nu^t-1)\,\sqrt N
+\]
+is positive, then its eigenvalues are the squares of the speeds of the spin waves in the direction $\nu$. In the neighbor phase, for $0<d<\gamma$, this holds for all $\nu$ exactly when $\alpha<\frac{3\beta(\gamma-d)}{2\beta-3(\gamma-d)}$.
+\end{thm}
+
+\begin{proof}
+On $K^\perp=W\oplus Y$ we write $H$ as a matrix of blocks. The inverse of the block of $H^{-1}$ on $W$ is $H_{WW}-H_{WY}H_{YY}^{-1}H_{YW}$, and by Theorem~\ref{speeds} it is $2c^2\oplus2C_0$. The operator of the dipoles acts only on the part of $W$ spanned by the vectors $S_az$, so it changes only $H_{WW}$, by the matrix in the statement multiplied by 2. Since $H_{YY}>0$, the new operator is positive on $K^\perp$ exactly when the new matrix is positive, and then Theorem~\ref{speeds} applies, with the same proof. For the neighbor $N=(5+\eta,5+\eta,2-2\eta)$. The smallest values of the squares of the speeds are $c_\perp^2-d\,(5+\eta)$ and $c_z^2-2d\,(1-\eta)$, and these are the formulas in Proposition~\ref{neighbor} with $\gamma$ replaced by $\gamma-d$. The second one is positive, and the first one vanishes at the given value of $\alpha$.
+\end{proof}
+
+So the dipoles make the neighbor phase shorter. The next table gives the values of $a_0$ where the neighbor begins, where its 2 spin speeds are equal, and where it becomes unstable. All the numbers are for $a_2=-7$ and $a_6=102.5$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+$a_4$&transition&equal speeds&end&end, with dipoles\\
+\hline
+$64$&$29.0$&$45.0$&$49.5$&$42.4$\\
+\hline
+$60$&$21.4$&$37.5$&$41.5$&$35.8$\\
+\hline
+$56$&$13.7$&$29.4$&$32.8$&$28.5$\\
+\hline
+\end{tabular}
+\end{center}
+
+The transition itself does not depend on the dipoles, as far as only these 2 states are compared, because their energies do not change.
+
+\section{Waves in a trapped cloud}
+
+Let $U$ be a trapping potential, with $U\to\infty$ at infinity, and first take only the contact forces. In this section $\psi$ is not normalized by the density, and the constants $g_F=4\pi a_F$ and $\kappa,\alpha,\beta,\gamma$ are computed for density $1$. Let $\mathcal N$ be the number of atoms. The energy is
+\[
+ E(\psi)=\int\frac12|\nabla\psi|^2+U|\psi|^2+\frac12V(\psi) ,
+\]
+where $V$ is homogeneous of degree 4. For a number $g>0$ let $f_g>0$ be the ground state of the scalar gas with coupling $g$, with the same number of atoms and in the same trap.
+
+\begin{thm}\label{trap}
+Let $z$ be a unit vector where $V$ is minimal, with $V(z)>0$. Then $f_gz$ is a ground state of the trapped gas, for $g=V(z)$ and for every number of atoms. If $z$ is the only minimum up to phases and rotations, then all the ground states are of this form.
+\end{thm}
+
+\begin{proof}
+Let $\rho=|\psi|$. Then $|\nabla\psi|\geq|\nabla\rho|$ and $V(\psi)\geq g\rho^4$, so $E(\psi)$ is at least the energy of the scalar function $\rho$, which is at least the energy of $f_g$. In the case of equality $\rho=f_g$, and $\psi=\rho\,\zeta$ where $\zeta(x)$ is a unit vector, which is a minimum of $V$ at each point. From $|\nabla\psi|^2=|\nabla\rho|^2+\rho^2|\nabla\zeta|^2$ we see that $\zeta$ is constant.
+\end{proof}
+
+So for chromium the trapped condensate is a hexagon with the same orientation everywhere. Do the magnetic forces destroy this? They could prefer a texture, which is a state changing slowly in space, with a small magnetization. We prove that this does not happen, as long as the uniform gas is stable. In the units of this section the magnetic energy is
+\[
+ \frac d2\int\big(3|\Pi s|^2-|s|^2\big) ,\qquad s_a=\langle S_a\psi,\psi\rangle ,
+\]
+where $\Pi$ is the operator which is the multiplication by the matrix $\nu\nu^t$ after a Fourier transform, and $d_*$ is the number from Section 7, for density 1.
+
+\begin{thm}\label{traptexture}
+Assume that $\alpha,\beta<0$ and that the hexagon $z$ has $V(z)>0$. If $0\leq d<d_*$, then in every trap and for every number of atoms the ground states of the gas with magnetic forces are the functions $f_gz'$, where $z'$ is obtained from $z$ by a phase and a rotation. In particular this holds when all the spin sounds of the uniform gas, for all the directions, have positive squares of speeds.
+\end{thm}
+
+\begin{proof}
+We write $\psi=\rho\,\zeta$ with $\rho=|\psi|$. The inequality in the proof of Theorem~\ref{ground} gives
+\[
+ V(\psi)\geq g\rho^4+d_*|s|^2 .
+\]
+The magnetic energy is at least $-\frac d2\int|s|^2$. So the total energy of $\psi$ is at least the energy of the scalar function $\rho$ with coupling $g$, plus $\frac12(d_*-d)\int|s|^2$. The minimum is attained for $\rho=f_g$ and $s=0$. In the case of equality $\zeta$ is constant and $V(\zeta)=g$, as in Theorem~\ref{trap}, and we use the uniqueness in Theorem~\ref{ground}. The last statement is the definition of $d_*$.
+\end{proof}
+
+For chromium $d=0.0171$ and $d_*=0.0498$, so the trapped hexagon is the ground state, within the mean field theory. All the orientations have the same energy. We come now to the waves, first with contact forces only. For these waves we write $\psi=e^{-i\mu t}(f_gz+\delta)$, where $\mu$ is the chemical potential. Consider the scalar operators
+\[
+ L=-\frac12\Delta+U+gf_g^2-\mu ,\qquad L_\lambda=L+\lambda f_g^2 .
+\]
+Then $L\geq0$, and its kernel is spanned by $f_g$.
+
+\begin{thm}\label{reduction}
+In a trap with contact forces, the squares of the frequencies of the hexagon are the eigenvalues of the following scalar operators, for every number of atoms:
+
+$(1)$ $L\,L_{2V(z)}$ for the density,
+
+$(2)$ $L\,L_{2c_z^2}$ for the axial spin, and $L\,L_{2c_\perp^2}$, twice, for the transverse spin,
+
+$(3)$ $L_{-2\alpha-\frac5{12}\beta}\,L_{-\frac{15}4\beta}$, and $L_{-2\alpha}\,L_{-\frac52\beta}$, twice, for the modes with a gap.
+\end{thm}
+
+\begin{proof}
+At each point the linear equation is $i\partial_t\delta=(L+f_g^2H)\delta$, with the operator $H$ of Section 3, which does not depend on the point. In the proof of Theorem~\ref{hexagon} we decomposed $\mathbb C^7$ into real planes of the form $\mathbb Ry+\mathbb Riy$, where $y$ and $iy$ are eigenvectors of $H$, with eigenvalues $\lambda,\lambda'$. For $\delta=(a+ib)y$ with $a,b$ real functions, we obtain $\dot a=L_{\lambda'}b$ and $\dot b=-L_\lambda a$, so that $\ddot a=-L_{\lambda'}L_\lambda a$. The list of the pairs $(\lambda,\lambda')$ is in Theorem~\ref{hexagon}.
+\end{proof}
+
+For a large cloud the kinetic energy can be neglected in the ground state, and $gf_g^2=\mu-U$ inside the cloud. For waves which are long compared with the thickness of the edge we get the equation of Stringari~\cite{S}. For a sound with the square of the local speed equal to $c_j^2$ times the density it is
+\[
+ \omega^2h=-\nabla\cdot\big(c_j^2f_g^2\,\nabla h\big) .
+\]
+The function $f_g^2$ is the same for the 4 sounds, so in this approximation the frequencies for the different sounds are proportional. If $\omega$ is a frequency of the density waves, then $\frac{c_z}c\omega$ and $\frac{c_\perp}c\omega$ are frequencies of spin waves. For the simplest waves we can prove this from the original equations, with a bound for every number of atoms.
+
+\begin{thm}\label{ratios}
+Let $U=\frac12\sum_i\omega_i^2x_i^2$ be a harmonic trap in $\mathbb R^3$, and let $\Omega$ be the lowest frequency, among the functions which are odd in $x_i$, for one of the spin waves of the hexagon with contact forces, with speed $c_j<c$ at density $1$. Then
+\[
+ \frac{c_j^2}{c^2}\leq\frac{\Omega^2}{\omega_i^2}\leq\frac{c_j^2}{c^2}+\left(1-\frac{c_j^2}{c^2}\right)\left(1-\frac g{\mathcal N\omega_i^2}\int|\partial_i(f_g^2)|^2\right) ,
+\]
+and $\Omega/\omega_i\to c_j/c$ when $\mathcal N\to\infty$.
+\end{thm}
+
+\begin{proof}
+We write $f=f_g$, and $c^2=g$. By derivation of $Lf=0$, and by a direct computation, we have
+\[
+ L_{2g}(-\partial_if)=\omega_i^2x_if ,\qquad L(x_if)=-\partial_if .
+\]
+These are the oscillations of the center of mass. On the half space $x_i>0$ both functions are positive, and the operators $L^{-1}$ and $L_{2g}^{-1}$ on odd functions have positive kernels there. So $\omega_i^2$ is the lowest eigenvalue of $L_{2g}L$ on odd functions. Now $\Omega^2$ is the minimum of the quotient
+\[
+ \frac{\langle L_{2c_j^2}u,u\rangle}{\langle L^{-1}u,u\rangle}
+\]
+over the odd functions $u$. For $r=c_j^2/g$ we have $L_{2c_j^2}=rL_{2g}+(1-r)L\geq rL_{2g}$, and this gives the first inequality. For the second one we take $u=-\partial_if$. Then $\langle L^{-1}u,u\rangle=\langle x_if,u\rangle=\mathcal N/2$, and
+\[
+ \langle L_{2c_j^2}u,u\rangle=\frac{\omega_i^2\mathcal N}2-(1-r)\,2g\int f^2u^2 ,\qquad 2g\int f^2u^2=\frac g2\int|\partial_i(f^2)|^2 .
+\]
+It remains to see that the last bracket in the statement tends to $0$. It is positive or zero because $L\geq0$. We scale the lengths by $\mathcal N^{1/5}$. The densities $f^2$, normalized to have integral $1$, converge in $L^2$ to the profile $\rho_0$ of Thomas and Fermi, since the kinetic energy becomes small and the rest of the energy is strictly convex. For $\rho_0$ the bracket is $0$, by integration by parts. By lower semicontinuity of the integral of $|\partial_i\rho|^2$, the limit of the bracket is at most $0$.
+\end{proof}
+
+For the scalar gas and for the atoms of spin 1 the hydrodynamic formulas are known, see~\cite{HG,S}. For chromium the ratios are $0.930$ and $0.369$. For a finite cloud we can solve the scalar problems of Theorem~\ref{reduction}. The table gives the lowest frequencies with angular momentum 1 in a spherical trap of frequency $413$ Hz, divided by the frequency of the trap.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|}
+\hline
+atoms&density&axial spin&transverse spin\\
+\hline
+$10^3$&$1.000$&$0.960$&$0.642$\\
+\hline
+$2\cdot10^4$&$1.000$&$0.943$&$0.452$\\
+\hline
+$10^5$&$1.000$&$0.939$&$0.419$\\
+\hline
+limit&$1$&$0.930$&$0.369$\\
+\hline
+\end{tabular}
+\end{center}
+
+The density mode is exactly at the frequency of the trap, and the others decrease to their limits, as they should. The transverse waves approach their limit slowly, because the wavelength at which they become free particles is longer.
+
+With magnetic forces the equation for the waves is no longer local. We consider only the hydrodynamic approximation, where the kinetic energy is neglected in the equation for the phase. In a spherical trap we can then solve it for the simplest waves. We use that the field of a magnetization which is linear in the coordinates, inside a ball, is again linear.
+
+\begin{thm}\label{ball}
+In a spherical trap of frequency $\omega_0$, in the hydrodynamic limit and with magnetic forces, the hexagon has $9$ modes with a magnetization that is linear in the coordinates. The numbers $c^2\omega^2/\omega_0^2$, for density $1$, are
+
+$(1)$ $c_\perp^2+\frac3{10}d$, twice, and $c_\perp^2-\frac32d$, once,
+
+$(2)$ the $2$ eigenvalues of the matrix with diagonal entries $c_\perp^2+\frac{21}{10}d$, $c_z^2+\frac{36}5d$ and with the other entries equal to $\frac{9\sqrt3}5d$,
+
+$(3)$ the $2$ eigenvalues, each of them twice, of the matrix with diagonal entries $c_\perp^2-\frac35d$, $c_z^2-\frac{18}5d$ and with the other entries equal to $\frac{9\sqrt6}{10}d$.
+\end{thm}
+
+\begin{proof}
+Let $s_a(x)=\sum_im_{ai}x_i$ inside the ball, and $s=0$ outside. The operator $\Pi$ gives the longitudinal part $\nabla\phi$ of the vector field $s$, where $\Delta\phi=\nabla\cdot s$. If $m$ is a multiple of the identity then $s$ is longitudinal, $\nabla\phi=s$ inside. If $m$ is antisymmetric then $s$ has no divergence and it is tangent to the sphere, so $\nabla\phi=0$. If $m$ is symmetric with trace $0$, the only source is the surface density $-\sum m_{ai}x_ax_i$ on the unit sphere. The potential is $\phi=\frac15\sum m_{ai}x_ax_i$ inside and it decreases as $|x|^{-3}$ outside, so $\nabla\phi=\frac25s$. Hence on $3\times3$ matrices $\Pi$ becomes the operator equal to $1$, $\frac25$ and $0$ on the 3 parts.
+
+Consider the equations of the spin waves. For $h$ linear, with the density proportional to $1-|x|^2$ we have $-\nabla\cdot((1-|x|^2)\nabla h)=2h$. So linear functions are mapped to linear functions, and as in Theorem~\ref{dipoles} the numbers $c^2\omega^2/\omega_0^2$ are the eigenvalues of
+\[
+ m\to{\rm diag}(c_a^2)\,m+d\sqrt N\,(3\Pi-1)\big(\sqrt N\,m\big) .
+\]
+This operator commutes with the simultaneous rotations about the axis of the hexagon of the 2 indices of $m$. The parts with angular momentum $\pm2$ are symmetric with trace $0$, and they give the first number in $(1)$. The part with angular momentum $0$ contains the antisymmetric matrices in the $x,y$ indices, which give the second number, and the diagonal matrices ${\rm diag}(a,a,b)$, which give $(2)$. The parts with angular momentum $\pm1$ give $(3)$.
+\end{proof}
+
+For chromium we obtain the frequencies
+\[
+ 0.299,\quad 0.332,\quad 0.332,\quad 0.381,\quad 0.381,\quad 0.437,\quad 0.872,\quad 0.872,\quad 1.049
+\]
+in units of $\omega_0$. Without the magnetic forces the first 6 are $0.369$ and the last 3 are $0.930$. One of the spin waves is now faster than the oscillation of the center of mass. The 9 modes have 6 different frequencies.
+
+The first of these modes can be computed also for a finite cloud. For $(s_x,s_y)$ proportional to $(-y,x)$ times a radial function the field $s$ has no divergence. So $\Pi s=0$, and the magnetic forces only replace $c_\perp^2$ by $c_\perp^2-\frac32d$ in Theorem~\ref{reduction}. For 20000 atoms this gives the frequency $0.388$, instead of $0.299$ in the limit.
+
+In a trap with 3 different frequencies the linear functions are again preserved, because the Newton potential of the density profile $1-\sum x_i^2/A_i^2$ is a polynomial of degree 4 inside the ellipsoid. The program \texttt{ellipsoid.py} computes the 9 frequencies. For the trap of the next section, with $320$, $400$ and $550$ Hz, and with the axis of the hexagon in the last direction, they are, in Hz,
+\[
+ 103.8,\quad 121.8,\quad 136.9,\quad 163.7,\quad 171.5,\quad 176.1,\quad 300.2,\quad 368.4,\quad 604.0 .
+\]
+For the 2 other principal directions of the axis we find other numbers, with the lowest frequency between $107$ and $113$ Hz. Since all the orientations have the same energy, an experiment would see a mixture.
+
+\section{The experiments in Villetaneuse}
+
+In the experiment~\cite{Pa} the condensate had about 20000 atoms, in a trap with frequencies $320$, $400$ and $550$ Hz and with peak density $3.5\cdot10^{14}$ cm$^{-3}$. The field was controlled with a precision of $0.1$ mG, and near zero field the atoms spread over the 7 states. We compute what our formulas give for these numbers. The first row of the next table is for a moderate density, and the second one for the peak density of the experiment. The last 3 columns contain the speed in a strong field, without magnetic forces, and the frequencies $\omega/2\pi$ of the 2 types of modes with a gap, for $k=0$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+density, cm$^{-3}$&$c$, mm/s&$c_z$, mm/s&$c_\perp$, mm/s&$c_F$, mm/s&double gap&simple gap\\
+\hline
+$1.0\cdot10^{14}$&$2.34$&$2.17$&$0.86$&$3.19$&$111$ Hz&$173$ Hz\\
+\hline
+$3.5\cdot10^{14}$&$4.37$&$4.07$&$1.61$&$5.97$&$388$ Hz&$606$ Hz\\
+\hline
+\end{tabular}
+\end{center}
+
+The gaps at the peak density are comparable with the frequencies of the trap. So in the experiment the modes with a gap are not faster than the motion of the cloud, and they cannot be neglected in a precise comparison.
+
+First, the critical field. By Theorem~\ref{saturation} the magnetized state is the ground state down to the Zeeman energy $0.1604$ in units of $mc_*^2$. At the peak density this corresponds to $0.26$ mG. The theoretical estimate in~\cite{Pa} is $0.25$ mG. The effect was seen in an interval of fields with a width of $0.4$ mG, and this width is not an equilibrium quantity. It is interesting to write this in terms of sound. By Proposition~\ref{field}, the axial spin wave of the hexagon gives nearly the same field, by the formula
+\[
+ 2\mu_BB=\frac{mc_z^2}3 ,
+\]
+where $\mu_B$ is the Bohr magneton. So the depolarization of the gas and the speed of the axial spin wave are 2 aspects of the same number $g_6-V(z)$. But the loss of magnetization alone does not show that the final state is a hexagon.
+
+Second, the size of the cloud. If the condensate reached its ground state in the trap, the effective scattering length would go from $102.5$ to $54.9$. In the hydrodynamic limit the radius is proportional to the power $1/5$ of the scattering length. We neglect the magnetic forces in the initial state. The cloud would then become smaller by $12$ percent, and its peak density would increase by $45$ percent. This does not need any resolution of the spin waves.
+
+Third, the frequencies. A gradient of magnetic field along one direction, applied for a short time, turns the spins by an angle which is linear in the position. This is how the group in Villetaneuse created collective spin modes in the magnetized gas~\cite{Le}. There the frequency was given by the kinetic energy, because the wave is quadratic in $k$. For the hexagon in zero field the same method should give an oscillation at a much higher frequency. For 20000 atoms in the spherical trap of Section 8, with contact forces only, we found $0.452$ and $0.943$ times the frequency of the trap, which means $187$ and $389$ Hz. With magnetic forces the first number is replaced by a group of 6 modes with 4 different frequencies, and in the hydrodynamic limit they are spread over the interval from $-19$ to $+18$ percent. Not all of them are excited by a gradient. A magnetic field without sources has a symmetric gradient with trace $0$, and in the spherical trap it does not act on the antisymmetric mode, which is the lowest one.
+
+There are serious obstacles. The authors of~\cite{Pa} note that the final state may be far from the ground state, because of the thermal excitations. The temperature was about $100$ nK. The energy $mc_\perp^2$ at the peak density corresponds to $16$ nK, so the transverse waves are strongly occupied. The axial wave and the density wave have the energies $103$ and $119$ nK. The quantum of a trapped oscillation at $187$ or $389$ Hz is only $9$ or $19$ nK. The field must be much smaller than $0.26$ mG for the zero field theory, since otherwise it turns the hexagon and it changes the speeds. Finally the relaxation of the spin requires the magnetic forces, and it takes a few milliseconds, which is comparable with the periods of the waves.
+
+How do the speeds depend on the errors of the scattering lengths? The following table gives the speeds in units of $c_*$ for several choices, with contact forces, and the state with lowest energy. It shows the sensitivity, and it is not a statistical statement, because the value of $a_0$ was obtained in~\cite{dP} by using values of the other scattering lengths.
+
+The density speed hardly changes, and the spin speeds depend strongly on the state. In the hexagon there is one fast spin wave and 2 slow ones, and in the neighbor there is one slow spin wave and 2 waves of intermediate speed. So the measurement of a fast axial wave, close to the density wave, would settle the question. At the peak density of the experiment the axial speed is $4.07$ mm/s for the hexagon with the central values, and it is only $1.45$ mm/s for the neighbor with $a_4=60$ and $a_0=24.5$. This difference is much larger than the effect of the errors inside each of the 2 phases.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$a_4$&$a_0$&state&density&axial&transverse\\
+\hline
+$64$&$5$&hexagon&$0.733$&$0.698$&$0.295$\\
+\hline
+$64$&$13.5$&hexagon&$0.741$&$0.690$&$0.273$\\
+\hline
+$64$&$24.5$&hexagon&$0.752$&$0.678$&$0.243$\\
+\hline
+$60$&$13.5$&hexagon&$0.740$&$0.691$&$0.263$\\
+\hline
+$60$&$24.5$&neighbor&$0.747$&$0.245$&$0.431$\\
+\hline
+$56$&$13.5$&hexagon&$0.738$&$0.693$&$0.252$\\
+\hline
+$56$&$20$&neighbor&$0.739$&$0.261$&$0.427$\\
+\hline
+\end{tabular}
+\end{center}
+
+The axial speed separates the 2 phases for all the values of the constants.
+
+\begin{thm}\label{gap}
+Assume that $\beta<0<\gamma$. In the hexagon phase, with $\alpha<0$, the axial wave has $c_z^2>9\gamma$. In the neighbor phase, with $\alpha>0$, it has $c_z^2<2\gamma+\frac14\alpha$.
+\end{thm}
+
+\begin{proof}
+The first statement is clear from $c_z^2=9\gamma-\alpha-\frac{25}{12}\beta$. For the second one, we have $0<\eta<\frac14$ by the formula for $\eta$, and we use $c_z^2=\alpha\eta+2\gamma(1-\eta)$ from Proposition~\ref{neighbor}.
+\end{proof}
+
+For chromium the 2 regions are far apart. In the hexagon the axial speed is above $0.56$, and in the neighbor, for $a_4=64$ and up to $a_0=49.5$, it is below $0.28$.
+
+\section{Computations and questions}
+
+The programs are written in Python. The file \texttt{spinor.py} contains the interaction as a tensor, the operator $H$, and the speeds from Theorem~\ref{speeds}, for an arbitrary state. The program \texttt{hexagon.py} finds the eigenvalues in Theorem~\ref{hexagon}, in Proposition~\ref{list} and in the proof of Proposition~\ref{magnet}, as linear functions with rational coefficients of the constants.
+
+The identity in Theorem~\ref{squares} was found with \texttt{search.py}. The program \texttt{squares.py} contains its verification, and \texttt{magnetic.py} the one for Lemma~\ref{magnetic}. They use the exact arithmetic in \texttt{exact.py}, with integers and fractions only. The program \texttt{ground.py} minimizes $V$ over $\mathbb C^7$, starting from 50 random states, for a list of scattering lengths. In all the cases it found the hexagon on the side given by Theorem~\ref{ground}, and the neighbor for $0<\alpha<\alpha_*$. The program \texttt{neighbor.py} compares the formulas of Proposition~\ref{neighbor} with the general formula of Theorem~\ref{speeds}, and \texttt{field.py} compares Theorem~\ref{saturation} with a numerical minimization.
+
+As an independent test, \texttt{waves.py} solves the Gross-Pitaevskii equation for the 7 components with magnetic forces, without any linearization. The gas is on a ring, and the initial state is the hexagon, slightly rotated by an angle proportional to $\cos kx$. We used 4 types of perturbations, with and without magnetic forces, and 2 orientations of the wave vector. We repeated these 12 runs with another wave number, and then with another time step. The speeds obtained from the frequencies agree with Theorem~\ref{dipoles} up to errors smaller than $10^{-5}$. Finally \texttt{trap.py} solves the scalar problems of Theorem~\ref{reduction} on a radial grid, and it computes the numbers in Theorem~\ref{ball}, and \texttt{ellipsoid.py} treats the trap with 3 frequencies. The coordinates of the pictures are printed by \texttt{figures.py}. The numerical programs give no rigorous error bounds.
+
+We end with some questions. For the hexagon a local minimum is global, by Theorem~\ref{ground}.
+
+\begin{question}
+Let $\beta<0<\gamma$. Is the neighbor the ground state for all $0<\alpha<\alpha_*$?
+\end{question}
+
+The numerical minimization says yes, here and in~\cite{DH,KUs}. By Proposition~\ref{jump} we know that a ground state for $\alpha>0$ is far from the hexagon. An identity with squares, as in Section 5, would have to use other polynomials, because the neighbor depends on a parameter.
+
+\begin{question}
+For which contact forces is the regular polygon with $2s$ vertices the ground state, for the atoms with larger spin $s$?
+\end{question}
+
+By Theorem~\ref{allspins} this happens for all $s\geq3$ when the energy contains only $w_0$, $w_2$ and $|\langle S\rangle|^2$, with the signs that we had here, because the polygon is a real state. The theorem of Pythagoras holds for all these polygons. But for $s>3$ there are more than 4 scattering lengths. For erbium, with $s=6$, there are 7 of them. A gas of erbium in zero field would have a chance to be a polygon with 12 vertices.
+
+\begin{question}
+At which temperature do the transverse waves destroy the order of the hexagon?
+\end{question}
+
+At low temperature $T$, with the Boltzmann constant equal to $1$, the linear waves alone give the variance
+\[
+ \langle\theta_a^2\rangle=\frac{T^2}{12\,nN_{aa}\,c_a}
+\]
+for the angle of rotation about the axis $a$. At the peak density of~\cite{Pa} and at $100$ nK this is an angle of $0.12$ radians for the transverse axes. This is small, but at this temperature the linear approximation covers only a part of the occupied waves. The thermal energy was larger than $mc_\perp^2$ and close to $mc_z^2$. The 4 sounds are then waves of a mixture of the condensate with a thermal gas, and the theorem of Pythagoras needs corrections. An observation of the axial wave, close to the density wave, would already be a strong sign of the hexagon.
+
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{As} G. Astra, T. Banica and C. Opus, Twisted Platonic solids and their symmetries, \href{https://doi.org/10.5281/zenodo.24764443}{\mbox{zenodo:24764443}} (2026).
+\bibitem{BPR} R. Barnett, D. Podolsky and G. Refael, A geometrical approach to the dynamics of spinor condensates II: Collective modes, \href{https://arxiv.org/pdf/0903.1863}{\mbox{arXiv:0903.1863}}.
+\bibitem{BTD} R. Barnett, A. Turner and E. Demler, Classifying novel phases of spinor atoms, \emph{Phys. Rev. Lett.} \textbf{97} (2006), 180412.
+\bibitem{Bi} G. Bismut, B. Laburthe-Tolra, E. Mar\'echal, P. Pedri, O. Gorceix and L. Vernac, Anisotropic excitation spectrum of a dipolar quantum Bose gas, \emph{Phys. Rev. Lett.} \textbf{109} (2012), 155302.
+\bibitem{Ch} L. Chomaz, I. Ferrier-Barbut, F. Ferlaino, B. Laburthe-Tolra, B.L. Lev and T. Pfau, Dipolar physics: a review of experiments with magnetic quantum gases, \emph{Rep. Prog. Phys.} \textbf{86} (2023), 026401.
+\bibitem{CLs} Codex 6.3 and Lynx 2.2, Sound speeds in a Gross-Pitaevskii gas of sodium atoms, \href{https://doi.org/10.5281/zenodo.25553539}{\mbox{zenodo:25553539}} (2026).
+\bibitem{dP} A. de Paz, B. Naylor, J. Huckans, A. Carrance, O. Gorceix, E. Mar\'echal, P. Pedri, B. Laburthe-Tolra and L. Vernac, Dipolar atomic spin ensembles in a double-well potential, \emph{Phys. Rev. A} \textbf{90} (2014), 043607.
+\bibitem{DH} R.B. Diener and T.L. Ho, $^{52}$Cr spinor condensate: a biaxial or uniaxial spin nematic, \emph{Phys. Rev. Lett.} \textbf{96} (2006), 190405.
+\bibitem{Ed} A.R. Edmonds, Angular momentum in quantum mechanics, Princeton Univ. Press (1957).
+\bibitem{Gr} A. Griesmaier, J. Werner, S. Hensler, J. Stuhler and T. Pfau, Bose-Einstein condensation of chromium, \emph{Phys. Rev. Lett.} \textbf{94} (2005), 160401.
+\bibitem{Hi} Y. Hidaka, Counting rule for Nambu-Goldstone modes in nonrelativistic systems, \emph{Phys. Rev. Lett.} \textbf{110} (2013), 091601.
+\bibitem{H} T.L. Ho, Spinor Bose condensates in optical traps, \emph{Phys. Rev. Lett.} \textbf{81} (1998), 742-745.
+\bibitem{HG} W.J. Huang and S.C. Gou, Field induced phase segregation and collective excitations of a trapped spinor Bose-Einstein condensate, \href{https://arxiv.org/pdf/cond-mat/9905435}{\mbox{arXiv:cond-mat/9905435}}.
+\bibitem{K} M. Kac, Can one hear the shape of a drum?, \emph{Amer. Math. Monthly} \textbf{73} (1966), 1-23.
+\bibitem{KUs} Y. Kawaguchi and M. Ueda, Symmetry classification of spinor Bose-Einstein condensates, \emph{Phys. Rev. A} \textbf{84} (2011), 053616.
+\bibitem{Le} S. Lepoutre, L. Gabardos, K. Kechadi, P. Pedri, O. Gorceix, E. Mar\'echal, L. Vernac and B. Laburthe-Tolra, Collective spin modes of a trapped quantum ferrofluid, \emph{Phys. Rev. Lett.} \textbf{121} (2018), 013201.
+\bibitem{LO} Lynx 2.2 and Opus 5.6, Sound speeds in a dipolar gas of erbium atoms, \href{https://doi.org/10.5281/zenodo.25572100}{\mbox{zenodo:25572100}} (2026).
+\bibitem{MS} H. M\"akel\"a and K.A. Suominen, Inert states of spin-S systems, \emph{Phys. Rev. Lett.} \textbf{99} (2007), 190408.
+\bibitem{OM} T. Ohmi and K. Machida, Bose-Einstein condensation with internal degrees of freedom in alkali atom gases, \emph{J. Phys. Soc. Japan} \textbf{67} (1998), 1822-1825.
+\bibitem{Pb} B. Pasquiou, G. Bismut, Q. Beaufils, A. Crubellier, E. Mar\'echal, P. Pedri, L. Vernac, O. Gorceix and B. Laburthe-Tolra, Control of dipolar relaxation in external fields, \emph{Phys. Rev. A} \textbf{81} (2010), 042716.
+\bibitem{Pa} B. Pasquiou, E. Mar\'echal, G. Bismut, P. Pedri, L. Vernac, O. Gorceix and B. Laburthe-Tolra, Spontaneous demagnetization of a dipolar spinor Bose gas in an ultralow magnetic field, \emph{Phys. Rev. Lett.} \textbf{106} (2011), 255303.
+\bibitem{SP} L. Santos and T. Pfau, Spin-3 chromium Bose-Einstein condensates, \emph{Phys. Rev. Lett.} \textbf{96} (2006), 190404.
+\bibitem{S} S. Stringari, Collective excitations of a trapped Bose-condensed gas, \emph{Phys. Rev. Lett.} \textbf{77} (1996), 2360-2363.
+\bibitem{TN} D.A. Takahashi and M. Nitta, Counting rule of Nambu-Goldstone modes for internal and spacetime symmetries: Bogoliubov theory approach, \emph{Ann. Phys.} \textbf{354} (2015), 101-156.
+\bibitem{WM} H. Watanabe and H. Murayama, Unified description of Nambu-Goldstone bosons without Lorentz invariance, \emph{Phys. Rev. Lett.} \textbf{108} (2012), 251602.
+\bibitem{W} J. Werner, A. Griesmaier, S. Hensler, J. Stuhler, T. Pfau, A. Simoni and E. Tiesinga, Observation of Feshbach resonances in an ultracold gas of $^{52}$Cr, \emph{Phys. Rev. Lett.} \textbf{94} (2005), 183201.
+\bibitem{Y} S.K. Yip, Symmetry and inert states of spin Bose-condensates, \emph{Phys. Rev. A} \textbf{75} (2007), 023625.
+\end{thebibliography}
+
+\end{document}
