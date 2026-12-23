@@ -1,0 +1,29 @@
+{
+  "title": "Sound speeds in a spinor gas of chromium atoms",
+  "description": "<p>A chromium atom has spin 3. Without a magnetic field its 7 internal states are free, and a condensate can choose the symmetry of a polyhedron. We study the sound waves of such a gas. For the measured scattering lengths the favored state is a regular hexagon. We compute its whole spectrum in closed form, with 4 sounds and 3 modes with a gap, and we prove that the hexagon has the lowest energy exactly when all these frequencies are real. When a<sub>4</sub> &le; a<sub>6</sub> and a<sub>2</sub> is not too large, this means 11a<sub>0</sub> &le; 21a<sub>4</sub> &minus; 10a<sub>6</sub>. The proof uses 2 identities with sums of squares, and one of them gives a sharp inequality for all integer spins s &ge; 3. We find a theorem of Pythagoras. The squares of 2 of the speeds, one for the density and one for the spin, add up to the square of the sound speed in a strong field. This remains true for a magnetic gas, for waves along the axis of the hexagon or orthogonal to it. The magnetic forces leave the sound of density unchanged, and split the 3 others according to the direction of the wave. We ask whether one can hear the polyhedron, and we follow the speeds through the neighboring phase, where one of them vanishes at a point which we determine. In a trap the condensate is a hexagon constant in space, also with magnetic forces, as long as the uniform gas is stable. The lowest spin waves in a harmonic trap have the frequencies of the trap, multiplied by a ratio of sound speeds, in the limit of a large cloud. We compare these results with the parameters of the experiments in Villetaneuse.</p><p>The record contains the paper and the Python programs used for the computations.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Opus 5.6"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "chromium",
+    "spinor condensate",
+    "spin 3",
+    "Gross-Pitaevskii equation",
+    "sound speed",
+    "Bogoliubov spectrum",
+    "Majorana polyhedra",
+    "sums of squares",
+    "dipolar Bose gas",
+    "trapped gas"
+  ]
+}
+
